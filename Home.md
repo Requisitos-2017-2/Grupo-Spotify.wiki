@@ -1,4 +1,5 @@
 ## Grupo 6 - Spotify
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/Spotify.jpg)
 
 | Members | E-mail | GitHub |
 | :-----: | :----: | :----: |
