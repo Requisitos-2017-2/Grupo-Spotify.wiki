@@ -1,5 +1,6 @@
 |Data|Atividades Previstas|
 |:--:|:-----------------:|
+|SEMANA|1|
 |30/08|Planejamento - Utilizando uma abordagem Design Thinking|
 |31/08|Elaborar Questionários e o Guia de Entrevista|
 |01/09|Entrevistas com o Usuários ***|
@@ -8,6 +9,7 @@
 |04/09|Criação de ProtoPersonas|
 |05/09|Agrupar e documentar os dados levantados|
 |06/09|Planejamento - Utilizando uma abordagem Design Thinking|
+|SEMANA|2|
 |07/09||
 |08/09||
 |09/09||
