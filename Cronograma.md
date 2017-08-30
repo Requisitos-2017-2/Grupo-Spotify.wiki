@@ -23,9 +23,11 @@
 ### 1 Planejamento
 
 Reunião do time de Elicitação a fim de conhecer as fases da abordagem Design Thinking. Constata-se que é uma abordagem bastante valiosa, buscando a solução de problemas de forma coletiva e também colaborativa, em uma perspectiva bastante empatica com os stakeholders. No Design Thinking(DT) as pessoas são colocadas no centro de desenvolvimento do produto – não somente o consumidor final, mas todos os envolvidos na ideia.
+
 Em poucas palavras o processo DT consiste em tentar mapear e mesclar - de maneira que agregue - a experiência cultural, a visão de mundo, processos, dentre outros, no intuito de obter uma visão mais completa na hora de propor soluções de maneira a melhor ultrapassar as possíveis barreiras.
+
 O time será dividido em dois, sendo que um estará voltado para identificar o perfil do usuário e o outro para levantar dados acerca do aplicativo _Spotify_. Após a realização da atividades por parte dos times, os dados levantados serão agrupados a fim de obtermos várias e diversas visões tanto de usuário como da aplicação. 
-Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a cada semana o time se reúne e expõe suas opiniões a respeito das técnicas de elicitação propostas. De maneira a avaliar quais técnicas foram mais positivas e quas não agregaram tanto ao contexto atual do time.
+Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a cada semana o time se reúne e expõe suas opiniões a respeito das técnicas de elicitação propostas. De maneira a avaliar quais técnicas foram mais positivas e quais não agregaram tanto ao contexto atual do time.
 
 ### 2 Questionários e Guia
 
