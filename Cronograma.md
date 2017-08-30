@@ -6,7 +6,7 @@
 |02/09|Análises dos dados coletados|
 |03/09|Brainstorming de funcionalidades a partir dos dados|
 |04/09|Criação de ProtoPersonas|
-|05/09||
+|05/09|Agrupar e documentar os dados levantados|
 |06/09|Planejamento - Utilizando uma abordagem Design Thinking|
 |07/09||
 |08/09||
@@ -26,8 +26,15 @@ Reunião do time de Elicitação a fim de conhecer as fases da abordagem Design 
 Em poucas palavras o processo DT consiste em tentar mapear e mesclar - de maneira que agregue - a experiência cultural, a visão de mundo, processos, dentre outros, no intuito de obter uma visão mais completa na hora de propor soluções de maneira a melhor ultrapassar as possíveis barreiras.
 O time será dividido em dois, sendo que um estará voltado para identificar o perfil do usuário e o outro para levantar dados acerca do aplicativo _Spotify_. Após a realização da atividades por parte dos times, os dados levantados serão agrupados a fim de obtermos várias e diversas visões tanto de usuário como da aplicação. 
 Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a cada semana o time se reúne e expõe suas opiniões a respeito das técnicas de elicitação propostas. De maneira a avaliar quais técnicas foram mais positivas e quas não agregaram tanto ao contexto atual do time.
+
 ### 2 Questionários e Guia
+
 ### 3 Entrevistas
+
 ### 4 Análises
+
 ### 5 Brainstorming
+
 ### 6 ProtoPersonas
+
+### 7 Agrupar e Documentar
