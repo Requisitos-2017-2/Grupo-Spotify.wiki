@@ -1,4 +1,8 @@
-# Cronograma
+# Sumário
+[1. Cronograma](#cronograma)
+- [1.1 Relatório Descritivo](#relat%C3%B3rio-descritivo-das-atividades-realizadas)
+
+# 1. Cronograma
 |Data|Atividades Previstas|
 |:--:|:-----------------:|
 |**1**|**PRIMEIRA SEMANA**|
@@ -21,9 +25,9 @@
 
 *** - Usuários em seus diferentes níveis.
 
-## Relatório descritivo das atividades realizadas
+## 1.1. Relatório Descritivo
 
-### 1 Planejamento
+### 1.1.1. Planejamento
 
 Reunião do time de Elicitação a fim de conhecer as fases da abordagem Design Thinking. Constata-se que é uma abordagem bastante valiosa, buscando a solução de problemas de forma coletiva e também colaborativa, em uma perspectiva bastante empatica com os stakeholders. No Design Thinking(DT) as pessoas são colocadas no centro de desenvolvimento do produto – não somente o consumidor final, mas todos os envolvidos na ideia.
 
@@ -32,14 +36,14 @@ Em poucas palavras o processo DT consiste em tentar mapear e mesclar - de maneir
 O time será dividido em dois, sendo que um estará voltado para identificar o perfil do usuário e o outro para levantar dados acerca do aplicativo _Spotify_. Após a realização da atividades por parte dos times, os dados levantados serão agrupados a fim de obtermos várias e diversas visões tanto de usuário como da aplicação. 
 Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a cada semana o time se reúne e expõe suas opiniões a respeito das técnicas de elicitação propostas. De maneira a avaliar quais técnicas foram mais positivas e quais não agregaram tanto ao contexto atual do time, ou seja, priorizar as informações que mais agregam através da técnica de _MoSCoW_.
 
-### 2 Questionários e Guia
+### 1.1.2. Questionários e Guia
 
-### 3 Entrevistas
+### 1.1.3. Entrevistas
 
-### 4 Análises
+### 1.1.4. Análises
 
-### 5 Brainstorming
+### 1.1.5. Brainstorming
 
-### 6 ProtoPersonas
+### 1.1.6 ProtoPersonas
 
-### 7 Agrupar e Documentar
+### 1.1.7 Agrupar e Documentar
