@@ -1,6 +1,6 @@
 # Sumário
 [1. Cronograma](#cronograma)
-- [1.1 Relatório Descritivo](#relat%C3%B3rio-descritivo-das-atividades-realizadas)
+- [1.1 Relatório Descritivo](#11-relat%C3%B3rio-descritivo)
 
 # 1. Cronograma
 |Data|Atividades Previstas|
