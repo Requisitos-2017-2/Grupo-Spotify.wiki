@@ -8,7 +8,7 @@
   - [1.1.5. BrainStorming](#115-brainstorming)
   - [1.1.6. ProtoPersonas](#116-protopersonas)
   - [1.1.7. Agrupar e Documentar](#117-agrupar-e-documentar)
-- [2.1 Relatório Descritivo - Semana 2](#11-relat%C3%B3rio-descritivo---semana-2)
+- [2.1 Relatório Descritivo - Semana 2](#21-relat%C3%B3rio-descritivo---semana-2)
   - [2.1.1. Planejamento](#211-planejamento)
 
 # 1. Cronograma
