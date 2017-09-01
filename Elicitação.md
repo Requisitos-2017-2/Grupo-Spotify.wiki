@@ -1,6 +1,6 @@
 # Sumário
 [1. Cronograma](#cronograma)
-- [1.1 Relatório Descritivo - Semana 1](#11-relat%C3%B3rio-descritivo)
+- [1.1 Relatório Descritivo - Semana 1](#11-relat%C3%B3rio-descritivo---semana-1)
   - [1.1.1. Planejamento](#111-planejamento) 
   - [1.1.2. Questionários e Guia](#112-question%C3%A1rios-e-guia)
   - [1.1.3. Entrevistas](#113-entrevistas)
@@ -8,6 +8,8 @@
   - [1.1.5. BrainStorming](#115-brainstorming)
   - [1.1.6. ProtoPersonas](#116-protopersonas)
   - [1.1.7. Agrupar e Documentar](#117-agrupar-e-documentar)
+- [2.1 Relatório Descritivo - Semana 2](#11-relat%C3%B3rio-descritivo---semana-2)
+  - [2.1.1. Planejamento](#211-planejamento)
 
 # 1. Cronograma
 |Data|Atividades Previstas|
@@ -54,3 +56,7 @@ Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a c
 ### 1.1.6 ProtoPersonas
 
 ### 1.1.7 Agrupar e Documentar
+
+## 2.1. Relatório Descritivo - Semana 2
+
+### 2.1.1. Planejamento
