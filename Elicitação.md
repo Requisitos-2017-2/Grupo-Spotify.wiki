@@ -53,6 +53,10 @@ Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a c
 
 ### 1.1.5. Brainstorming
 
+_Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups, projetos e etc como uma técnica para resolver problemas específicos, para desenvolver novas ideias ou projetos, para juntar informação e para estimular o pensamento criativo. É um processo bastante comum realizado em sessões, onde um grupo de pessoas se reune e exepressa seus pensamentos e ideias para que possam chegar a um consenso ou até mesmo novos conceitos, gerando ideias inovadoras.
+
+Em nosso projeto, os requisitos coletados previamente serão utilizados por cada membro do time para que possam propor possíveis novas funcionalidades para o aplicativo Spotify, essas proposições serão realizadas através de uma sessão de BrainStorming.
+
 ### 1.1.6 ProtoPersonas
 
 ### 1.1.7 Agrupar e Documentar
