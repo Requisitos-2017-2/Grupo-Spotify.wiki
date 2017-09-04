@@ -19,7 +19,7 @@
 |31/08|Elaborar Questionários e o Guia de Entrevista|
 |01/09|Entrevistas com o Usuários ***|
 |02/09|Análises dos dados coletados|
-|03/09|Brainstorming de funcionalidades a partir dos dados|
+|03/09|Brainstorming sobre os dados coletados|
 |04/09|Criação de ProtoPersonas|
 |05/09|Agrupar e documentar os dados levantados|
 |06/09|Planejamento - Utilizando uma abordagem Design Thinking|
