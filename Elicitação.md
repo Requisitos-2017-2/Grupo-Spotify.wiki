@@ -47,9 +47,9 @@ Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a c
 
 ### 1.1.2. Questionários e Guia
 
-Foram criados dois formulários e um guia de entrevista pela equipe. Cada qual seguindo um objetivo diferente em relação à coleta de dados a cerca da aplicação Spotify, o _modus operandi_ dos usuários e o mini mundo em que estão inclusos.
+Foram criados dois formulários e um guia de entrevista pela equipe. Cada qual seguindo um objetivo diferente em relação à coleta de dados acerca da aplicação Spotify, o _modus operandi_ dos usuários e o mini mundo em que estão inclusos.
 
-Os formulários foram criados para explorarem dois tipos de questões a cerca do trabalho: o primeiro tem como objetivo captar informações a cerca do usuário e seu perfil, o segundo busca captar informações relevantes quanto ao uso do sistema do Spotify.
+Os formulários foram criados para explorarem dois tipos de questões acerca do trabalho: o primeiro tem como objetivo captar informações do usuário e seu perfil, o segundo busca captar informações relevantes quanto ao uso do sistema do Spotify.
 
 O Guia de Entrevista tem como objetivos principais: conhecer a base de usuários regulares do Spotify para entender suas preferências, e entender melhor como se da a relação entre o usuário e a aplicação.
 
