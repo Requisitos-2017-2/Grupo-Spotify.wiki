@@ -24,13 +24,13 @@
 |05/09|Agrupar e documentar os dados levantados|
 |06/09|Planejamento - Utilizando uma abordagem Design Thinking|
 |**2**|**SEGUNDA SEMANA**|
-|07/09||
-|08/09||
-|09/09||
-|10/09||
-|11/09||
-|12/09||
-|13/09||
+|07/09|FERIADO|
+|08/09|Entrevista - Usuário|
+|09/09|Entrevista - Aplicação|
+|10/09|Entrevista - Artista|
+|11/09|Evolução das ProtoPersonas|
+|12/09|Análise dos Dados Coletados|
+|13/09|Técnica de Priorização - MOSCOW|
 
 *** - Usuários em seus diferentes níveis.
 
