@@ -9,6 +9,12 @@
   - [1.1.6. ProtoPersonas](#116-protopersonas)
 - [2.1 Relatório Descritivo - Semana 2](#21-relat%C3%B3rio-descritivo---semana-2)
   - [2.1.1. Planejamento](#211-planejamento)
+  - [2.1.2. Entrevista - Usuário]()
+  - [2.1.3. Entrevista - Aplicação]()
+  - [2.1.4. Entrevista - Artista]()
+  - [2.1.5. Evolução das ProtoPersonas]()
+  - [2.1.6. Análises](#216-an%C3%A1lises)
+  - [2.1.7. MOSCOW - Priorização]()
 
 # 1. Cronograma
 |Data|Atividades Previstas|
@@ -73,7 +79,6 @@ Abaixo alguns exemplos dos modelos desenvolvidos pelo time:
 ## 2.1. Relatório Descritivo - Semana 2
 
 ### 2.1.1. Planejamento
-
 ### 2.1.2. Entrevista - Usuário
 ### 2.1.3. Entrevista - Aplicação
 ### 2.1.4. Entrevista - Artista
