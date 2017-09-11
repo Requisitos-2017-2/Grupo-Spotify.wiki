@@ -7,7 +7,6 @@
   - [1.1.4. Análises](#114-an%C3%A1lises)
   - [1.1.5. BrainStorming](#115-brainstorming)
   - [1.1.6. ProtoPersonas](#116-protopersonas)
-  - [1.1.7. Agrupar e Documentar](#117-agrupar-e-documentar)
 - [2.1 Relatório Descritivo - Semana 2](#21-relat%C3%B3rio-descritivo---semana-2)
   - [2.1.1. Planejamento](#211-planejamento)
 
@@ -71,8 +70,14 @@ Inicialmente, as _personas_ são um personagem fictício criado para representar
 
 Abaixo alguns exemplos dos modelos desenvolvidos pelo time:
 
-### 1.1.7 Agrupar e Documentar
-
 ## 2.1. Relatório Descritivo - Semana 2
 
 ### 2.1.1. Planejamento
+
+### 2.1.2. Entrevista Usuário
+|08/09|Entrevista - Usuário|
+|09/09|Entrevista - Aplicação|
+|10/09|Entrevista - Artista|
+|11/09|Evolução das ProtoPersonas|
+|12/09|Análise dos Dados Coletados|
+|13/09|Técnica de Priorização - MOSCOW|
