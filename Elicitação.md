@@ -62,6 +62,8 @@ O Guia de Entrevista tem como objetivos principais: conhecer a base de usuários
 
 ### 1.1.4. Análises
 
+Após a coleta dos dados por meios dos formulários, a equipe se deparou com resultados esperados e resultados totalmente inesperados. Um exemplo desses dados foi a faixa etária dos usuários, em que se descobriu uma participação relevante de usuários com idades entre 40 e 60 anos.
+
 ### 1.1.5. Brainstorming
 
 _Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups, projetos e etc como uma técnica para resolver problemas específicos, para desenvolver novas ideias ou projetos, para juntar informação e para estimular o pensamento criativo. É um processo bastante comum realizado em sessões, onde um grupo de pessoas se reune e exepressa seus pensamentos e ideias para que possam chegar a um consenso ou até mesmo novos conceitos, gerando ideias inovadoras.
