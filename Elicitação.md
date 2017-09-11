@@ -74,10 +74,9 @@ Abaixo alguns exemplos dos modelos desenvolvidos pelo time:
 
 ### 2.1.1. Planejamento
 
-### 2.1.2. Entrevista Usuário
-|08/09|Entrevista - Usuário|
-|09/09|Entrevista - Aplicação|
-|10/09|Entrevista - Artista|
-|11/09|Evolução das ProtoPersonas|
-|12/09|Análise dos Dados Coletados|
-|13/09|Técnica de Priorização - MOSCOW|
+### 2.1.2. Entrevista - Usuário
+### 2.1.3. Entrevista - Aplicação
+### 2.1.4. Entrevista - Artista
+### 2.1.5. Evolução das ProtoPersonas
+### 2.1.6. Análises
+### 2.1.7. MOSCOW - Proriorização
