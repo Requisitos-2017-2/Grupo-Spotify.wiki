@@ -71,54 +71,54 @@ O sistema deve manter todos os dados referentes a todo tipo de clientes e conte�
 - Modos de degradação (o modo aceitável de operação quando o sistema tiver sido degradado de alguma maneira)
 - Utilização de recursos: memória, disco, comunicações etc.
 
-7.             Interfaces
+7. Interfaces
 
-8.1            Interfaces de Usuário
+8. Interfaces de Usuário
 
-8.1.1	Tela inicial
+8.1	Tela inicial
 
-8.1.1.1	Desktop
+8.1.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.1.2	Mobile
 INSERIR IMAGEM
 
-8.1.2	Login
+8.2	Login
 
-8.1.1.1	Desktop
+8.2.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.2.2	Mobile
 INSERIR IMAGEM
 
-8.1.3	Home
+8.3	Home
 
-8.1.1.1	Desktop
+8.3.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.3.2	Mobile
 INSERIR IMAGEM
 
-8.1.4	Página de Procura
+8.4	Página de Procura
 
-8.1.1.1	Desktop
+8.4.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.4.2	Mobile
 INSERIR IMAGEM
 
-8.1.5	Biblioteca
+8.5	Biblioteca
 
-8.1.1.1	Desktop
+8.5.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.5.2	Mobile
 INSERIR IMAGEM
 
-8.1.6	Rádio
+8.6	Rádio
 
-8.1.1.1	Desktop
+8.6.1	Desktop
 INSERIR IMAGEM
 
-8.1.1.2	Mobile
+8.6.2	Mobile
 INSERIR IMAGEM
