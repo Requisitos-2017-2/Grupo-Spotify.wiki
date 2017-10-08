@@ -60,21 +60,21 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 
 O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
-INSERIR IMAGEM
-Imagem 1 - Minha biblioteca desktop
+![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
+Imagem 1 - Início desktop
 
-INSERIR IMAGEM
-Imagem 2 - Minha biblioteca mobile
+![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
+Imagem 2 - Início mobile
 
 
 ## 4.2 Interface Gráfica
 
 A interface do sistema apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
 
-INSERIR IMAGEM
+![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)
 Imagem 3- Barra de navegação em aparelhos móveis
 
-INSERIR IMAGEM
+![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_desktop.png)
 Imagem 4 - Barra de navegação no desktop
 
 ## 4.3 Rapidez do Sistema
@@ -106,7 +106,7 @@ O sistema deve manter todos os dados referentes a todo tipo de clientes e conte�
 ## 8.1 Tela inicial
 
 ### 8.1.1 Desktop
-INSERIR IMAGEM
+![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_desktop.png)
 
 ## 8.1.2 Mobile
 INSERIR IMAGEM
