@@ -61,10 +61,10 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
 ![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
-*Início desktop*
+**Início desktop**
 
 ![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
-*Início mobile*
+**Início mobile**
 
 
 ## 4.2 Interface Gráfica
@@ -72,10 +72,10 @@ O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário
 A interface do sistema apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
 
 ![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)  
-*Barra de navegação em aparelhos móveis*
+**Barra de navegação em aparelhos móveis**
 
 ![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_lateral_desktop.png)  
-*Barra de navegação no desktop*
+**Barra de navegação no desktop**
 
 ## 4.3 Rapidez do Sistema
 
@@ -92,86 +92,91 @@ O sistema está disponível para uso 24 horas por dia e 7 dias por semana sendo 
 O sistema deve manter todos os dados referentes a todo tipo de clientes e conteúdo disponível.
 
 # 6. Desempenho
-[As características de desempenho do sistema devem ser descritas nesta seção. Inclua tempos de resposta específicos. Quando aplicável, faça referência, por nome, aos Casos de Uso relacionados.
-- Tempo de resposta de uma transação (médio, máximo)
-- Taxa de transferência (ex: transações por segundo)
-- Capacidade (ex: o número de clientes ou de transações que podem ser acomodados pelo sistema)
-- Modos de degradação (o modo aceitável de operação quando o sistema tiver sido degradado de alguma maneira)
-- Utilização de recursos: memória, disco, comunicações etc.
+- Tempo de resposta da aplicação não deve ser maior do que 3 segundos.
 
 # 7. Interfaces
 
-# 8. Interfaces de Usuário
+## 7.1 Interfaces de Usuário
 
-## 8.1 Tela inicial
+### 7.1.1 Tela inicial
 
-### 8.1.1 Desktop
+#### 7.1.1.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
 
-## 8.1.2 Mobile
+#### 7.1.1.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_phone.jpg)
 
 
-## 8.2 Login
+### 7.1.2 Login
 
-### 8.2.1 Desktop
+#### 7.1.2.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
 
-### 8.2.2 Mobile
+#### 7.1.2.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_cred_phone.jpg)
 
-## 8.3 Home
+### 7.1.3 Home
 
-### 8.3.1 Desktop
+#### 7.1.3.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
 
-### 8.3.2 Mobile
+#### 7.1.3.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
 
-## 8.4 Página de Procura
+### 7.1.4 Página de Procura
 
-### 8.4.1 Desktop
+#### 7.1.4.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_desktop.png)
 
-### 8.4.2 Mobile
+#### 7.1.4.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_phone.png)
 
-## 8.5 Biblioteca
+### 7.1.5 Biblioteca
 
-### 8.5.1 Desktop
+#### 7.1.5.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/recentes_desktop.png)
 
-### 8.5.2 Mobile
+#### 7.1.5.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/biblioteca_phone.png)
 
-## 8.6 Músicas
+### 7.1.6 Músicas
 
-### 8.6.1 Desktop
+#### 7.1.6.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_desktop.png)
 
-### 8.6.2 Mobile
+#### 7.1.6.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_phone.png)
 
-## 8.7 Artistas
+### 7.1.7 Artistas
 
-### 8.7.1 Desktop
+#### 7.1.7.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_desktop.png)
 
-### 8.7.2 Mobile
+#### 7.1.7.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_phone.png)
 
-## 8.8 Álbuns
+### 7.1.8 Álbuns
 
-### 8.8.1 Desktop
+#### 7.1.8.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
 
-### 8.8.2 Mobile
+#### 7.1.8.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_phone.png)
 
-## 8.9 Rádio
+### 7.1.9 Rádio
 
-### 8.9.1 Desktop
+#### 7.1.9.1 Desktop
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
 
-### 8.9.2 Mobile
+#### 7.1.9.2 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/radio_phone.png)
+
+## 7.2 Interfaces de Hardware
+O hardware deve possuir uma saída de áudio e possibilitar a comunicação com o servidor da aplicação Spotify via internet.
+
+## 7.3 Interfaces de Software
+| Plataforma | Linguagem |
+|:---|:---|
+| Desktop | C++ |
+| Android | Java |
+| iOS | Objective-C |
