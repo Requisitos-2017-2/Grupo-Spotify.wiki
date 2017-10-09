@@ -106,15 +106,16 @@ O sistema deve manter todos os dados referentes a todo tipo de clientes e conte�
 ## 8.1 Tela inicial
 
 ### 8.1.1 Desktop
-![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_desktop.png)
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
 
 ## 8.1.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_phone.jpg)
+
 
 ## 8.2 Login
 
 ### 8.2.1 Desktop
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
 
 ### 8.2.2 Mobile
 INSERIR IMAGEM
