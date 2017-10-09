@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/spotify_logo.png)
+
 #### Home
 
 * [Home](https://github.com/Requisitos-2017-2/Grupo06/wiki)
