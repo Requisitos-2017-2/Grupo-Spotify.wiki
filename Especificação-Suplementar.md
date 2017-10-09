@@ -1,10 +1,29 @@
+## Sumário
+
+1. [Introdução]()
+  1.1 []()
+  1.2 []()
+  1.3 []()
+  1.4 []()
+  1.5 []()
+2. []()  
+3. []()
+4. []()
+  4.1 []()
+  4.2 []()
+  4.3 []()
+5. []()
+  5.1 []()
+  5.2 []()
+6. []()
+
 # 1. Introdução
 
 ## 1.1 Finalidade
 Este documento tem como finalidade descrever as especificações suplementares do aplicativo spotify, definindo requisitos não funcionais que não são identificáveis em casos de uso. O documento possui descrições de usabilidade, performance, além de suportabilidade do spotify.
 
 ## 1.2 Escopo
-O documento possui elementos relacionados aos requisitos de performance, usabilidade, confiabilidade e outros elementos que não são funcionais no spotify.
+O artefato documenta requisitos não funcionais a serem supridos pela aplicação Spotify, abrangendo assuntos relacionados a funcionalidades não utilizáveis como usabilidade, confiabilidade, desempenho e interfaces.
 
 ## 1.3 Definições, Acrônimos e Abreviações
 - UC - casos de uso
@@ -15,7 +34,7 @@ O documento possui elementos relacionados aos requisitos de performance, usabili
 
 ## 1.5 Visão Geral
 
-Neste documento se encontram listados todas as especificações adicionais aos casos de uso,complementando o documento de especificação de caso de uso.
+O documento primeiramente aborda as especificações sobre requisitos mínimos do sistema para suportar a aplicação, logo após são definidos os critérios de usabilidade, em seguida de confiabilidade, desempenho e por último interfaces.
 
 # 2. Funcionalidade
 Os requisitos funcionais são expressos através dos casos de uso. 
