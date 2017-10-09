@@ -60,11 +60,11 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 
 O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
-INSERIR IMAGEM
-Imagem 1 - Minha biblioteca desktop
+![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
+Imagem 1 - Início desktop
 
-INSERIR IMAGEM
-Imagem 2 - Minha biblioteca mobile
+![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
+Imagem 2 - Início mobile
 
 
 ## 4.2 Interface Gráfica
