@@ -61,21 +61,21 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
 ![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
-Imagem 1 - Início desktop
+*Início desktop*
 
 ![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
-Imagem 2 - Início mobile
+*Início mobile*
 
 
 ## 4.2 Interface Gráfica
 
 A interface do sistema apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
 
-![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)
-Imagem 3- Barra de navegação em aparelhos móveis
+![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)  
+*Barra de navegação em aparelhos móveis*
 
-![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_desktop.png)
-Imagem 4 - Barra de navegação no desktop
+![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_lateral_desktop.png)  
+*Barra de navegação no desktop*
 
 ## 4.3 Rapidez do Sistema
 
@@ -118,36 +118,60 @@ O sistema deve manter todos os dados referentes a todo tipo de clientes e conte�
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
 
 ### 8.2.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_cred_phone.jpg)
 
 ## 8.3 Home
 
 ### 8.3.1 Desktop
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
 
 ### 8.3.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
 
 ## 8.4 Página de Procura
 
 ### 8.4.1 Desktop
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_desktop.png)
 
 ### 8.4.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_phone.png)
 
 ## 8.5 Biblioteca
 
 ### 8.5.1 Desktop
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/recentes_desktop.png)
 
 ### 8.5.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/biblioteca_phone.png)
 
-## 8.6 Rádio
+## 8.6 Músicas
 
 ### 8.6.1 Desktop
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_desktop.png)
 
 ### 8.6.2 Mobile
-INSERIR IMAGEM
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_phone.png)
+
+## 8.7 Artistas
+
+### 8.7.1 Desktop
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_desktop.png)
+
+### 8.7.2 Mobile
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_phone.png)
+
+## 8.8 Álbuns
+
+### 8.8.1 Desktop
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
+
+### 8.8.2 Mobile
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_phone.png)
+
+## 8.9 Rádio
+
+### 8.9.1 Desktop
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
+
+### 8.9.2 Mobile
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/radio_phone.png)
