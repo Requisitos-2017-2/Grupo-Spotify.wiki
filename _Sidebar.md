@@ -28,6 +28,9 @@
     -[:x: Planejamento]()  
 
   * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
-  * [:x: Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
+  * [:x: Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)  
 
+* **Intencional**
+
+  * [:x: iStar]()
 
