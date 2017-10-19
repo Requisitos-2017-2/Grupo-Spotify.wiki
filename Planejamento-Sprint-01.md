@@ -19,7 +19,7 @@
 
 | **ID**   | **Critérios de Aceitação**|
 | :------: |---------------------------------------|
-| **US01** | <ul><li></li><li></li><li></li></ul>  |
+| **US01** | <ul><li>Botão "Inscrever-se" na tela de início</li><li>Formulário de cadastro com os seguintes campos:</li></ul>  |
 | **US02** | <ul><li></li><li></li><li></li></ul>  |
 | **US03** | <ul><li></li><li></li><li></li></ul>  |
 | **US04** | <ul><li></li><li></li><li></li></ul>  |
