@@ -32,5 +32,5 @@
 
 * **Intencional**
 
-  * [:x: iStar]()
+  * [:x: iStar](https://github.com/Requisitos-2017-2/Grupo06/wiki/iStar)
 
