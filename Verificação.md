@@ -12,7 +12,7 @@
 - [ ] Atualizar wiki.
 
 ### iSTAR
-- [ ] Atualizar wiki.
+- [x] Atualizar wiki.
 
 ### ESPECIFICAÇÃO SUPLEMENTAR
 - [ ] Granularizar as funcionalidades que garantem a facilidade de uso.
