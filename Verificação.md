@@ -2,7 +2,7 @@
 - [ ] relações entre task e soft goals.
 - [ ] escopo pequeno.
 - [ ] especificar melhor tasks (especial de ux).
-- [ ] quebrar soft goals muito abrangentes.
+- [x] quebrar soft goals muito abrangentes.
 - [ ] especificar influencia da gravadora.
 - [ ] especificar compartilhamentos.
 - [ ] adicionar outros gerenciamentos (radio, biblio).
