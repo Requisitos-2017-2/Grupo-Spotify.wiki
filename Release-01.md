@@ -9,7 +9,7 @@
 # Épicos e Histórias
 
 * **EP01** - Eu, como usuário, desejo ter total controle sobre meu acesso à aplicação para minha segurança.
-   * **US01** - Eu, como usuário, desejo me cadastrar no Spotify para ter acesso as funcionalidades da aplicação. 
+   * **US01** - Eu, como usuário, desejo me cadastrar no Spotify para ter acesso as funcionalidades da aplicação.
    * **US02** - Eu, como usuário, desejo fazer login no Spotify, para ter acesso à minha conta.
    * **US03** - Eu, como usuário, desejo ouvir as músicas da minha biblioteca.
    * **US04** - Eu, como usuário, desejo me desconectar da minha conta no Spotify, para que alguém possa entrar com outra conta.

@@ -7,7 +7,7 @@
 ### Tabela de Histórias Designadas
 
 | **ID** | **História** | **Pontuação** |
-| :----: | ------------ |     :---:     | 
+| :----: | ------------ |     :---:     |
 | **US01**  | Eu, como usuário, desejo me cadastrar no Spotify para ter acesso as funcionalidades da aplicação | 8 |
 | **US02**  | Eu, como usuário, desejo fazer login no Spotify, para ter acesso à minha conta | 8 |
 | **US03**  | Eu, como usuário, desejo ouvir as músicas da minha biblioteca | 8 |

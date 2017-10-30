@@ -1,0 +1,17 @@
+# 1. Introdução
+
+Serão apresentados os modelos Strategic Dependency Model (SD) e o Srategic Rationale Model (SR) que utilizam conceitos do framework de modelagem de requisitos intencional iStar. O iStar é baseado na Engenharia de Requisitos Orientada à Meta que busca especificar metas e identificar requisitos que possam viabilizar esses objetivos.
+
+# 2. Strategic Dependency Model (SD)
+
+![SD](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/final_istar.jpg)
+
+# 3. Strategic Rationale Model (SR)
+
+## 3.1. Usuário Free 
+
+![Usuario free SR](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/rationale_usuario_free_end.jpg)
+
+## 3.2. Usuário Premium
+
+![Usuario premium SR](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/rationale_usuario_premium_end.jpg)

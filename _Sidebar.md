@@ -1,0 +1,37 @@
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/spotify_logo.png)
+
+#### Home
+
+* [Home](https://github.com/Requisitos-2017-2/Grupo06/wiki)
+
+#### Pré-rastreabilidade
+
+* [Rich Picture e Argumentação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Pr%C3%A9-Rastreabilidade)
+
+#### Elicitação de Requisitos
+
+* [:x: Planejamento da Elicitação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o)
+* [:x: Resultados da Elicitação]()
+
+#### Modelagem de Requisitos
+* **Inicial**  
+  - [:x: Cenários]()
+  - [:x: Léxicos]()
+* **Tradicional**
+  - [:x: Diagrama de Casos de Uso]()
+  - [:x: Descrição dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
+  - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+* **Ágil**
+  * **Sprint 01**  
+    -[:x: Planejamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Planejamento-Sprint-01)
+  * **Sprint 02**  
+    -[:x: Planejamento]()  
+
+  * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
+  * [:x: Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)  
+
+* **Intencional**
+
+  * [:x: iStar](https://github.com/Requisitos-2017-2/Grupo06/wiki/iStar)
+  * [:x: NFR Framework](https://github.com/Requisitos-2017-2/Grupo06/wiki/NFR-Framework)
+
