@@ -1,14 +1,14 @@
 ## Problemas Encontrados e Status de Solução
 
 ### NFR
-- [ ] relações entre task e soft goals.
+- [x] relações entre task e soft goals.
 - [ ] escopo pequeno.
 - [x] especificar melhor tasks (especial de ux).
 - [x] quebrar soft goals muito abrangentes.
 - [ ] especificar influencia da gravadora.
 - [ ] especificar compartilhamentos.
 - [ ] adicionar outros gerenciamentos (radio, biblio).
-- [ ] propaganda quebrar na task.
+- [ ] quebrar propaganda em mais tasks.
 - [ ] Atualizar wiki.
 
 ### iSTAR
