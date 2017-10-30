@@ -12,7 +12,7 @@
 - [ ] Atualizar wiki.
 
 ### iSTAR
-- [x] Atualizar wiki.
+
 
 ### ESPECIFICAÇÃO SUPLEMENTAR
 - [ ] Granularizar as funcionalidades que garantem a facilidade de uso.
@@ -33,6 +33,25 @@
 ### C&L
 - [ ] Adicionar mais lexicos devido à evolução do projeto.
 - [ ] Adicionar mais cenários devido à evolução do projeto.
+- [ ] fazer cenario Salvar música.
+- [ ] fazer cenario Salvar artista.
+- [ ] fazer cenario Salvar álbum.
+- [ ] fazer cenario Salvar estações.
+- [ ] fazer cenario Salvar Podcasts.
+- [ ] fazer cenario Curtir música.
+- [ ] fazer cenario Não curtir música.
+- [ ] fazer cenario Configurar qualidade de transmissão.
+- [ ] fazer cenario Configurar qualidade de Download.
+- [ ] fazer cenario Acessar biblioteca.
+- [ ] fazer lexico Biblioteca
+- [ ] fazer lexico estações
+- [ ] fazer lexico álbum
+- [ ] fazer lexico artista
+- [ ] fazer lexico curtir
+- [ ] fazer lexico não curtir
+- [ ] fazer lexico Download
+- [ ] fazer lexico podcasts
+- [ ] fazer lexico transmissão
 - [ ] Atualizar wiki.
 
 ### ARGUMENTAÇÃO
@@ -41,6 +60,6 @@
 
 ### RICH PICTURE
 - [ ] Os RP desenvolvidos não abrangem todo o escopo da aplicação.
-- [ ] fazer do artista.
+- [ ] fazer RP do artista.
 - [ ] Atualizar wiki.
 
