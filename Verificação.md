@@ -1,5 +1,6 @@
 ## Introdução
 Após reunião de planejamento foram identificadas as lacunas e erros nas técnicas de elicitação e modelagem de requisitos listadas na próxima seção.
+
 Feito isso foi acordado que haveria a divisão entre os membros do time para que houvesse o emprego de esforço na refatoração e melhoria dos artefatos gerados pela equipe até o presente momento. Entretanto antes disso foi elaborado o checklist a seguir com os principais aspectos que necessitam de melhorias.
 
 ## Problemas Encontrados e Status de Solução
