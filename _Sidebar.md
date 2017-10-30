@@ -22,13 +22,13 @@
   - [:x: Descrição dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
   - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * **Ágil**
+  * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
+  * [:x: Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
+
   * **Sprint 01**  
     -[:x: Planejamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Planejamento-Sprint-01)
   * **Sprint 02**  
-    -[:x: Planejamento]()  
-
-  * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
-  * [:x: Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)  
+    -[:x: Planejamento]()   
 
 * **Intencional**
 
