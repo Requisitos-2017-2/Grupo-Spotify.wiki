@@ -81,6 +81,9 @@ Abaixo alguns exemplos dos modelos desenvolvidos pelo time:
 ## 2.1. Relatório Descritivo - Semana 2
 
 ### 2.1.1. Planejamento
+Assim como o planejado no final da primeira semana, o time focou na parte e elicitação de requisitos ,tentando identificar as fontes de informações e executar a coleta de dados para ter uma melhor visão dos problemas encontradas pelo Spotify e em como deveriamos agir para diminuir ou acabar com essas dificuldades. 
+O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto específico.Dividiremos o time em 3 frentes,para cobrir uma maior área,sendo a primeira frete focada no ponto de vista do usuário,a segunda frente focada no ponto de vista da aplicação e a terceira focada no ponto de vista do artista.Para explorarmos cada frente tentando abstrair o máximo de informações possíveis ,decidimos primeiramente priorizar as fontes de informação,logo após a priorização escolhemos algumas técnicas para a elicitação de requisitos como brainstorming ,entrevistas,questionários e a introspecção.
+
 ### 2.1.2. Entrevista - Usuário
 ### 2.1.3. Entrevista - Aplicação
 ### 2.1.4. Entrevista - Artista
