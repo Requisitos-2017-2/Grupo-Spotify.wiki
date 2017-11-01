@@ -87,10 +87,12 @@ O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto es
 ### 2.1.2. Entrevista - Usuário
 Utilizamos formulários para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
 ### 2.1.3. Entrevista - Aplicação
-Utilizamos outro formulário para a aplicação,apesar de não ter tido muitas respostas devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify,o que mostra que grande parte das pessoas que o utilizam não sabem toda as funcionalidades que o spotify proporciona.
+Utilizamos outro formulário para a aplicação,apesar de não termos tido a quantidade de respostas na mesma proporção com as do usuário, devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify sobre as funcionalidades oferecidas .
 ### 2.1.4. Entrevista - Artista
 
 ### 2.1.5. Evolução das ProtoPersonas
 
 ### 2.1.6. Análises
+Após cada frente ter feito as entrevistas,juntamos as 3 frentes e debatemos os resultados que cada frente chegou ,para tentar abrangir todas as frentes.Entendemos ao fim das entrevistas muito mais que somente requisitos,entendemos que o espotify focado em mobile e o em desktop são duas aplicações diferentes,fazendo com que tenhamos requisitos para cada plataforma ,pois cada uma tem requisitos diferentes,mesmo sendo a mesma aplicação.
+
 ### 2.1.7. MOSCOW - Proriorização
