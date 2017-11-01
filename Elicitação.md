@@ -85,8 +85,12 @@ Assim como o planejado no final da primeira semana, o time focou na parte e elic
 O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto específico.Dividiremos o time em 3 frentes,para cobrir uma maior área,sendo a primeira frete focada no ponto de vista do usuário,a segunda frente focada no ponto de vista da aplicação e a terceira focada no ponto de vista do artista.Para explorarmos cada frente tentando abstrair o máximo de informações possíveis ,decidimos primeiramente priorizar as fontes de informação,logo após a priorização escolhemos algumas técnicas para a elicitação de requisitos como brainstorming ,entrevistas,questionários e a introspecção.
 
 ### 2.1.2. Entrevista - Usuário
+Utilizamos formulários para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
 ### 2.1.3. Entrevista - Aplicação
+Utilizamos outro formulário para a aplicação,apesar de não ter tido muitas respostas devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify,o que mostra que grande parte das pessoas que o utilizam não sabem toda as funcionalidades que o spotify proporciona.
 ### 2.1.4. Entrevista - Artista
+
 ### 2.1.5. Evolução das ProtoPersonas
+
 ### 2.1.6. Análises
 ### 2.1.7. MOSCOW - Proriorização
