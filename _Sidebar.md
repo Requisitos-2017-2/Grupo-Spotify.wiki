@@ -32,5 +32,5 @@
 * **Intencional**
 
   * [:x: iStar](https://github.com/Requisitos-2017-2/Grupo06/wiki/iStar)
-  * [:x: NFR Framework](https://github.com/Requisitos-2017-2/Grupo06/wiki/NFR-Framework)
+  * [NFR Framework](https://github.com/Requisitos-2017-2/Grupo06/wiki/NFR-Framework)
 
