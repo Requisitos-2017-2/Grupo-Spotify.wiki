@@ -216,7 +216,7 @@ Não há.
 ### 5.2.1 Pré Condições
 
 #### 5.2.1.1 Pré Condição 01 - Usuário deve estar logado
-Para ser possível do usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
+Para que seja possível o usuário usar uma playlist ele deve primeiro estar logado em uma conta válida.
 
 ## 5.3 Fluxos de Evento
 
@@ -229,19 +229,50 @@ Para ser possível do usuário entrar na aplicação, ele deve primeiro estar lo
 
 ### 5.3.2 Fluxos Alternativos
 
-#### 5.3.2.1 [FA01] – Compartilhar playlist
+#### 5.3.2.1 [FA01] – Criar playlist
+- No passo 3 do fluxo básico, o usuário seleciona o ícone de nota musical para criar playlists.
+- O usuário digita o nome da playlist.
+- O usuário seleciona a opção criar.
+- A playlist é criada com sucesso e o usuário retorna ao passo 3 do fluxo básico.
+
+#### 5.3.2.2 [FA02] – Compartilhar playlist
 - No passo 4 do fluxo básico, o usuário seleciona a opção de compartilhar a playlist.
+- O usuário seleciona a plataforma de compartilhamento.
+- O usuário seleciona quem deve receber o compartilhamento.
+- O usuário confirma o compartilhamento.
+- A playlist é compartilhada com sucesso.
 
-#### 5.3.2.1 [FA01] – Tornar playlist colaborativa
+#### 5.3.2.3 [FA03] – Tornar playlist colaborativa
 - No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist colaborativa.
+- A playlist se torna colaborativa.
 
-#### 5.3.2.1 [FA01] – Tornar playlist secreta
+#### 5.3.2.4 [FA04] – Tornar playlist não colaborativa
+- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist não colaborativa.
+- A playlist se torna não colaborativa.
+
+#### 5.3.2.5 [FA05] – Tornar playlist secreta
 - No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist secreta.
+- A playlist se torna secreta.
 
-		 	 
+#### 5.3.2.6 [FA06] – Tornar playlist pública
+- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist pública.
+- A playlist se torna pública.
+
+#### 5.3.2.7 [FA07] – Apagar playlist
+- No passo 4 do fluxo básico, o usuário seleciona a opção de apagar a playlist.
+- A playlist é apagada.
+
+#### 5.3.2.8 [FA08] – Renomear playlist
+- No passo 4 do fluxo básico, o usuário seleciona a opção de renomear a playlist.
+- A playlist é renomeada.
+
+#### 5.3.2.9 [FA09] – Ir para a rádio da playlist
+- No passo 4 do fluxo básico, o usuário seleciona a opção de ir para a rádio da playlist.
+- O usuário visualiza a rádio da playlist.
+	 	 
 ### 5.3.3 Fluxos de Exceção
 
-#### 5.3.3.1 [FE01] – Falha de conexão
+#### 5.3.3.6 [FE01] – Falha de conexão
 - Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão a não ser que o usuário possua a playlist baixada em seu dispositivo.
 
 ## 5.4 Regras de Negócio
@@ -253,4 +284,73 @@ Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baix
 Conta gratuita em que os usuários possuem conta com algumas limitações.	
 
 ## 5.5 Requisitos Especiais
+Não há.
+
+# 6. Caso de Uso 06
+
+## 6.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Ouvir músicas salvas | O usuário pode escolher uma música dentre várias | Usuário |
+
+## 6.2 Condições
+
+### 6.2.1 Pré Condições
+
+#### 6.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário ouvir uma música salva ele deve possuir conexão com a internet, a menos que ele tenha baixado as músicas.
+
+#### 6.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário ouvir uma música salva ele deve primeiro estar logado em uma conta válida.
+
+## 6.3 Fluxos de Evento
+
+### 6.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção Sua Biblioteca.
+- O usuário seleciona a opção Músicas.
+- O usuário seleciona uma música.
+- O usuário começa a ouvir as músicas salvas.
+
+### 6.3.2 Fluxos Alternativos
+
+#### 6.3.2.1 [FA01] – Ouvir em ordem aleatória 
+- No passo 3 do fluxo básico, o usuário seleciona a opção ordem aleatória.
+- O usuário começa a ouvir as músicas em ordem aleatória.
+
+#### 6.3.2.2 [FA02] – Baixar músicas 
+- No passo 3 do fluxo básico, o usuário seleciona a opção baixar.
+- As músicas salvas são baixadas para o dispositivo do usuário.
+
+#### 6.3.2.3 [FA03] – Remover música 
+- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção remover.
+- A música selecionada é removida da biblioteca.
+
+#### 6.3.2.4 [FA04] – Adicionar música à playlist
+- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção adicionar à playlist.
+- O usuário seleciona a playlist desejada.
+- A música é adicionada à playlist.
+
+#### 6.3.2.5 [FA05] – Adicionar música à fila 
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção adicionar à fila.
+- A música selecionada é adicionada á fila de reprodução.
+
+#### 6.3.2.6 [FA06] – Ver o álbum da música 
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ver o álbum.
+- O usuário é redirecionado para o álbum a que a música selecionada pertence.
+	 	 
+### 6.3.3 Fluxos de Exceção
+
+#### 6.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão a não ser que o usuário possua as músicas baixadas em seu dispositivo.
+
+## 6.4 Regras de Negócio
+
+### 6.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar as músicas.
+
+### 6.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 6.5 Requisitos Especiais
 Não há.
