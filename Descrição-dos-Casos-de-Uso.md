@@ -19,7 +19,7 @@
 
 - Usuário entra na aplicação.
 - Na tela inicial, o sistema apresenta o formulário de login.
-- O usuário digita seu login, senha e submete o formulário.
+- O usuário digita seu login, senha e submete o formulário.[FA01]
 - O usuário entra na aplicação.
 
 ### 1.3.2 Fluxos Alternativos
@@ -74,7 +74,7 @@ O usuário encontra a música que procurava.
 - O usuário entra na aplicação.
 - O usuário acessa o menu de busca.
 - O usuário digita no campo de busca o nome da música que está procurando.
-- O sistema coleta resultados relevantes à partir da pesquisa realizada.
+- O sistema coleta resultados relevantes à partir da pesquisa realizada.[FA01][FA02][FE01]
 - O usuário vê	os resultados e vê se o que ele procura está na lista de resultados.
 
 ### 2.3.2 Fluxos Alternativos
@@ -128,7 +128,7 @@ Para ser possível do usuário entrar na aplicação, ele deve primeiro estar lo
 
 ### 3.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção rádio no menu principal do dispositivo.
-- O usuário seleciona uma rádio.
+- O usuário seleciona uma rádio.[FA01]
 - O usuário começa a ouvir as músicas.
 
 ### 3.3.2 Fluxos Alternativos
@@ -179,7 +179,9 @@ Para poder usufruir da integração do Spotify com algumas redes sociais o usuá
 ### 4.3.1 Fluxo Básico
 - O usuário seleciona uma música em algum lugar na aplicação.
 - O usuário seleciona a opção compartilhar na música escolhida.
-- O usuário escolhe como irá compartilhar a música.
+- O usuário escolhe como irá compartilhar a música.[FA01]
+- O usuário seleciona quem vai receber a música compartilhada.
+- O compartilhamento é finalizado.
 
 ### 4.3.2 Fluxos Alternativos
 
@@ -223,8 +225,8 @@ Para que seja possível o usuário usar uma playlist ele deve primeiro estar log
 ### 5.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção Sua Biblioteca.
 - O usuário seleciona a opção Playlists.
-- O usuário abre a playlist selecionada.
-- O usuário seleciona uma música.
+- O usuário abre a playlist selecionada.[FA01]
+- O usuário seleciona uma música.[FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas da playlist.
 
 ### 5.3.2 Fluxos Alternativos
@@ -309,7 +311,7 @@ Para que seja possível o usuário ouvir uma música salva ele deve primeiro est
 ### 6.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção Sua Biblioteca.
 - O usuário seleciona a opção Músicas.
-- O usuário seleciona uma música.
+- O usuário seleciona uma música.[FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas salvas.
 
 ### 6.3.2 Fluxos Alternativos
@@ -338,6 +340,21 @@ Para que seja possível o usuário ouvir uma música salva ele deve primeiro est
 #### 6.3.2.6 [FA06] – Ver o álbum da música 
 - No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ver o álbum.
 - O usuário é redirecionado para o álbum a que a música selecionada pertence.
+
+#### 6.3.2.7 [FA07] – Ver o artista da música 
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ver o artista.
+- O usuário é redirecionado para o artista a que a música selecionada pertence.
+
+#### 6.3.2.8 [FA08] – Compartilhar a música 
+- No passo 3 do fluxo básico, o usuário seleciona a opção de compartilhar.
+- O usuário seleciona a plataforma de compartilhamento.
+- O usuário seleciona quem deve receber o compartilhamento.
+- O usuário confirma o compartilhamento.
+- A música é compartilhada com sucesso.
+
+#### 6.3.2.9 [FA09] – Ir para a rádio da música 
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ir para a rádio da música.
+- O usuário é redirecionado para a rádio a que a música selecionada pertence.
 	 	 
 ### 6.3.3 Fluxos de Exceção
 
@@ -347,10 +364,95 @@ Para que seja possível o usuário ouvir uma música salva ele deve primeiro est
 ## 6.4 Regras de Negócio
 
 ### 6.4.1 [RN01] Conta Premium	
-Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar as músicas.
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar as músicas da biblioteca.
 
 ### 6.4.2 [RN02] Conta Free
 Conta gratuita em que os usuários possuem conta com algumas limitações.	
 
 ## 6.5 Requisitos Especiais
+Não há.
+
+# 7. Caso de Uso 07
+
+## 7.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Ouvir álbuns | O usuário pode escolher um álbum dentre vários | Usuário |
+
+## 7.2 Condições
+
+### 7.2.1 Pré Condições
+
+#### 7.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário ouvir um álbum salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado o álbum.
+
+#### 7.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar logado em uma conta válida.
+
+## 7.3 Fluxos de Evento
+
+### 7.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção Sua Biblioteca.
+- O usuário seleciona a opção Álbuns.
+- O usuário seleciona um álbum.[FA01][FA02]
+- O usuário seleciona uma música.[FA03][FA04][FA05][FA06][FA07][FA08][FA09]
+- O usuário começa a ouvir as músicas do álbum.
+
+### 7.3.2 Fluxos Alternativos
+
+#### 7.3.2.1 [FA01] – Ouvir em ordem aleatória 
+- No passo 3 do fluxo básico, o usuário seleciona a opção ordem aleatória.
+- O usuário começa a ouvir as músicas do álbum em ordem aleatória.
+
+#### 7.3.2.2 [FA02] – Baixar músicas 
+- No passo 3 do fluxo básico, o usuário seleciona a opção baixar.
+- As músicas do álbum são baixadas para o dispositivo do usuário.
+
+#### 7.3.2.3 [FA03] – Remover música 
+- No passo 4 do fluxo básico, em uma música do álbum o usuário seleciona a opção remover.
+- A música selecionada é removida do álbum.
+
+#### 7.3.2.4 [FA04] – Adicionar música à playlist
+- No passo 4 do fluxo básico, em uma música do álbum o usuário seleciona a opção adicionar à playlist.
+- O usuário seleciona a playlist desejada.
+- A música é adicionada à playlist.
+
+#### 7.3.2.5 [FA05] – Adicionar música à fila 
+- No passo 4 do fluxo básico, em uma música específica do álbum o usuário seleciona a opção adicionar à fila.
+- A música selecionada é adicionada á fila de reprodução.
+
+#### 7.3.2.6 [FA06] – Ver o álbum da música 
+- No passo 4 do fluxo básico, em uma música específica o usuário seleciona a opção ver o álbum.
+- O usuário é redirecionado para o álbum a que a música selecionada pertence.
+
+#### 7.3.2.7 [FA07] – Ver o artista da música 
+- No passo 4 do fluxo básico, em uma música específica do álbum o usuário seleciona a opção ver o artista.
+- O usuário é redirecionado para o artista a que a música selecionada pertence.
+
+#### 7.3.2.8 [FA08] – Compartilhar a música 
+- No passo 4 do fluxo básico, o usuário seleciona a opção de compartilhar.
+- O usuário seleciona a plataforma de compartilhamento.
+- O usuário seleciona quem deve receber o compartilhamento.
+- O usuário confirma o compartilhamento.
+- A música é compartilhada com sucesso.
+
+#### 7.3.2.9 [FA09] – Ir para a rádio da música 
+- No passo 4 do fluxo básico, em uma música específica o usuário seleciona a opção ir para a rádio da música.
+- O usuário é redirecionado para a rádio a que a música selecionada pertence.
+	 	 
+### 7.3.3 Fluxos de Exceção
+
+#### 7.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão a não ser que o usuário possua as músicas baixadas em seu dispositivo.
+
+## 7.4 Regras de Negócio
+
+### 7.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar o álbum.
+
+### 7.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 7.5 Requisitos Especiais
 Não há.
