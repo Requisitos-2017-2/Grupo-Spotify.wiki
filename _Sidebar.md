@@ -18,7 +18,7 @@
   - [:x: Cenários e Léxicos](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-e-Lexicos)
 * **Tradicional**
   - [:x: Diagrama de Casos de Uso]()
-  - [:x: Descrição dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
+  - [:x: Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Descri%C3%A7%C3%A3o-dos-Casos-de-Uso)
   - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * **Ágil**
   * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
