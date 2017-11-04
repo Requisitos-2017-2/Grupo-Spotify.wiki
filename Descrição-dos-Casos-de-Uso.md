@@ -470,7 +470,7 @@ Não há.
 ### 8.2.1 Pré Condições
 
 #### 8.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
-Para que seja possível o usuário selecionar um artista salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado as músicas do usuário.
+Para que seja possível o usuário selecionar um artista salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado as músicas do artista.
 
 #### 8.2.1.2 Pré Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário selecionar um artista salvo ele deve primeiro estar logado em uma conta válida.
@@ -520,3 +520,134 @@ Conta gratuita em que os usuários possuem conta com algumas limitações.
 ## 8.5 Requisitos Especiais
 Não há.
 
+# 9. Caso de Uso 09
+
+## 9.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Ouvir podcast | O usuário pode escolher um podcast dentre vários | Usuário |
+
+## 9.2 Condições
+
+### 9.2.1 Pré Condições
+
+#### 9.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário ouvir um podcast salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado o podcast.
+
+#### 9.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário ouvir um podcast salvo ele deve primeiro estar logado em uma conta válida.
+
+## 9.3 Fluxos de Evento
+
+### 9.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção Sua Biblioteca.
+- O usuário seleciona a opção Podcasts e Vídeos.
+- O usuário seleciona um podcast.[FA01][FA02]
+- O usuário seleciona um episódio.[FA03][FA04][FA05]
+- O usuário ouve o podcast.
+
+### 9.3.2 Fluxos Alternativos
+
+#### 9.3.2.1 [FA01] – Remover podcast 
+- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção remover.
+- O podcast é removido.
+
+#### 9.3.2.2 [FA02] – Compartilhar podcast 
+- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção de compartilhar.
+- O usuário seleciona a plataforma de compartilhamento.
+- O usuário seleciona quem deve receber o compartilhamento.
+- O usuário confirma o compartilhamento.
+- O podcast é compartilhado com sucesso.
+
+#### 9.3.2.3 [FA03] – Baixar episódio do podcast 
+- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção baixar.
+- O episódio do podcast é baixado para o dispositivo do usuário.
+
+#### 9.3.2.4 [FA04] – Compartilhar episódio do podcast 
+- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção de compartilhar.
+- O usuário seleciona a plataforma de compartilhamento.
+- O usuário seleciona quem deve receber o compartilhamento.
+- O usuário confirma o compartilhamento.
+- O episódio do podcast é compartilhado com sucesso.
+
+#### 9.3.2.5 [FA05] – Adicionar episódio do podcast á fila 
+- No passo 3 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção adicionar à fila.
+- O episódio do podcast é adicionado á fila de reprodução.
+	 	 
+### 9.3.3 Fluxos de Exceção
+
+#### 9.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão a não ser que o usuário possua os episódios do podcast baixados em seu dispositivo.
+
+## 9.4 Regras de Negócio
+
+### 9.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar os episódios do podcast.
+
+### 9.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 9.5 Requisitos Especiais
+Não há.
+
+# 10. Caso de Uso 10
+
+## 10.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Ouvir estação | O usuário pode escolher uma estação dentre várias | Usuário |
+
+## 10.2 Condições
+
+### 10.2.1 Pré Condições
+
+#### 10.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário ouvir uma estação salva ele deve possuir conexão com a internet.
+
+#### 10.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário ouvir uma estação salva ele deve primeiro estar logado em uma conta válida.
+
+## 10.3 Fluxos de Evento
+
+### 10.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção Sua Biblioteca.
+- O usuário seleciona a opção Estações.
+- O usuário seleciona uma estação.[FA01][FA02][FA03]
+- O usuário seleciona uma música da estação.
+- O usuário ouve a estação.
+
+### 10.3.2 Fluxos Alternativos
+
+#### 10.3.2.1 [FA01] – Parar de seguir estação 
+- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção parar de seguir.
+- O usuário deixa de seguir a estação.
+
+#### 10.3.2.2 [FA02] – Ir para playlist da estação 
+- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção ir para playlist.
+- O usuário é redirecionado para a playlist da estação.
+
+#### 10.3.2.3 [FA03] – Criar nova estação 
+- No passo 3 do fluxo básico, o usuário seleciona a opção criar nova estação.
+- O usuário seleciona o campo buscar estações.
+- O usuário digita a estação.
+- O usuário pesquisa a estação.
+- O usuário seleciona a estação.
+- A nova estação é criada com sucesso.
+	 	 
+### 10.3.3 Fluxos de Exceção
+
+#### 10.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão.
+
+## 10.4 Regras de Negócio
+
+### 10.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar as músicas da estação.
+
+### 10.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 10.5 Requisitos Especiais
+Não há.
