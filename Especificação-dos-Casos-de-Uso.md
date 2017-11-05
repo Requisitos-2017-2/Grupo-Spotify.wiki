@@ -651,3 +651,60 @@ Conta gratuita em que os usuários possuem conta com algumas limitações.
 
 ## 10.5 Requisitos Especiais
 Não há.
+
+# 11. Caso de Uso 11
+
+## 11.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Ouvir daily mix | O usuário pode escolher um mix de músicas dentre vários | Usuário |
+
+## 11.2 Condições
+
+### 11.2.1 Pré Condições
+
+#### 11.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário ouvir um daily mix ele deve possuir conexão com a internet.
+
+#### 11.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário ouvir um daily mix ele deve primeiro estar logado em uma conta válida.
+
+## 11.3 Fluxos de Evento
+
+### 11.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção Sua Biblioteca.
+- O usuário seleciona a opção Seu Daily Mix.
+- O usuário seleciona um daily mix.
+- O usuário seleciona uma música do daily mix.[FA01][FA02][FA03]
+- O usuário ouve o daily mix.
+
+### 11.3.2 Fluxos Alternativos
+
+#### 11.3.2.1 [FA01] – Ouvir daily mix sequencialmente 
+- No passo 4 do fluxo básico, o usuário seleciona a opção play.
+- O usuário ouve o daily mix sequencialmente.
+
+#### 11.3.2.2 [FA02] – Pausar daily mix 
+- No passo 4 do fluxo básico, o usuário seleciona a opção pausar.
+- O usuário pausa a música no daily mix.
+
+#### 11.3.2.3 [FA03] – Ver todos os mixes
+- No passo 4 do fluxo básico, o usuário seleciona a opção ver todos os mixes.
+- O usuário é redirecionado para o passo 3 do fluxo básico.
+	 	 
+### 11.3.3 Fluxos de Exceção
+
+#### 11.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão.
+
+## 11.4 Regras de Negócio
+
+### 11.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar as músicas do daily mix.
+
+### 11.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 11.5 Requisitos Especiais
+Não há.
