@@ -34,6 +34,10 @@
   * [iStar](https://github.com/Requisitos-2017-2/Grupo06/wiki/iStar)
   * [NFR Framework](https://github.com/Requisitos-2017-2/Grupo06/wiki/NFR-Framework)
 
+* **Análise**
+
+  * [:x: Verificação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Verifica%C3%A7%C3%A3o)
+
 * **Pós-Rastreabilidade**
 
   * [Matrizes de Rastreabilidade](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade)
