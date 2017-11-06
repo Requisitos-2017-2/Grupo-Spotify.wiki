@@ -1,17 +1,17 @@
-# Foward From
+# Forward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Compartilhar playlist | :check: | - | :check: | :x: | :check: | :x: | :x: | :x: |
-| Buscar música | :check: | :check: | :check: | :x: | :check: | :check: | :check: | :check: |
-| Usabilidade do Spotify | :check: | :check: | :x: | :x: | :x: | :check: | :check: | :check: |
-| Ouvir rádio | :check: | - | :check: | :x: | :check: | :check: | :check: | :check: |
-| Manter Integridade de propriedade intelectual | :check: | - | :x: | :x: | :x: | :x: | :x: | :check: |
-| Compartilhar música | :check: | - | :check: | :x: | :check: | :x: | :check: | :check: |
-| Ouvir playlist | :x: | - | :check: | :x: | :check: | :x: | :x: | :check: |
-| Escolher qualidade de transmissão | :x: | - | :check: | :x: | :x: | :x: | :x: | :check: |
+| Compartilhar playlist | :ok: | - | :ok: | :x: | :ok: | :x: | :x: | :x: |
+| Buscar música | :ok: | :ok: | :ok: | :x: | :ok: | :ok: | :ok: | :ok: |
+| Usabilidade do Spotify | :ok: | :ok: | :x: | :x: | :x: | :ok: | :ok: | :ok: |
+| Ouvir rádio | :ok: | - | :ok: | :x: | :ok: | :ok: | :ok: | :ok: |
+| Manter Integridade de propriedade intelectual | :ok: | - | :x: | :x: | :x: | :x: | :x: | :ok: |
+| Compartilhar música | :ok: | - | :ok: | :x: | :ok: | :x: | :ok: | :ok: |
+| Ouvir playlist | :x: | - | :ok: | :x: | :ok: | :x: | :x: | :ok: |
+| Escolher qualidade de transmissão | :x: | - | :ok: | :x: | :x: | :x: | :x: | :ok: |
 | Ouvir músicas salvas | - | - | - | - | - | - | - | - |
-| Ouvir álbuns | :check: | - | :check: | :x: | :x: | :x: | :check: | :check: |
-| Ouvir artista | :check: | - | :check: | :x: |   | :check: | :x: | :x: |
+| Ouvir álbuns | :ok: | - | :ok: | :x: | :x: | :x: | :ok: | :ok: |
+| Ouvir artista | :ok: | - | :ok: | :x: |   | :ok: | :x: | :x: |
 
 # Backward From
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
