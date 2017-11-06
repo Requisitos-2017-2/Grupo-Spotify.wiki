@@ -1,5 +1,19 @@
-# Backward-From
+# Foward From
+| Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Compartilhar playlist | :check: | - | :check: | :x: | :check: | :x: | :x: | :x: |
+| Buscar música | :check: | :check: | :check: | :x: | :check: | :check: | :check: | :check: |
+| Usabilidade do Spotify | :check: | :check: | :x: | :x: | :x: | :check: | :check: | :check: |
+| Ouvir rádio | :check: | - | :check: | :x: | :check: | :check: | :check: | :check: |
+| Manter Integridade de propriedade intelectual | :check: | - | :x: | :x: | :x: | :x: | :x: | :check: |
+| Compartilhar música | :check: | - | :check: | :x: | :check: | :x: | :check: | :check: |
+| Ouvir playlist | :x: | - | :check: | :x: | :check: | :x: | :x: | :check: |
+| Escolher qualidade de transmissão | :x: | - | :check: | :x: | :x: | :x: | :x: | :check: |
+| Ouvir músicas salvas | - | - | - | - | - | - | - | - |
+| Ouvir álbuns | :check: | - | :check: | :x: | :x: | :x: | :check: | :check: |
+| Ouvir artista | :check: | - | :check: | :x: |   | :check: | :x: | :x: |
 
+# Backward From
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
 | --- | ---- | ------------------ | --- | --- | --- | --- | --- |
 | 1 | Compartilhar playlist | Um usuário compartilha com outro usuário um conjunto de músicas | <ul><li>O usuário clica no botão &quot;Sua Biblioteca&quot;. </li><li>O usuário clica no botão &quot; Músicas&quot; </li><li>O usuário escolhe a música e seleciona a opção &quot; Compartilhar&quot; </li><li>O usuário escolhe um aplicativo para compartilhar</li><li>O usuário escolhe um usuário e compartilha a música</li></ul> | Funcional | Usuário | Backlog do produto | 1.0 |
