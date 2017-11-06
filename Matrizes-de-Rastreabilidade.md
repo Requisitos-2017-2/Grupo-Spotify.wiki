@@ -1,7 +1,7 @@
 # Forward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
 | Música seja buscada | :white_check_mark: | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Biblioteca seja mantida | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
