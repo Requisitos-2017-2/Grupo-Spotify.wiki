@@ -1,24 +1,24 @@
 # Forward From
-| Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
+| Requisitos | Rich Picture | Argumentação | Cenários e Léballot_box_with_checkicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |
-| Música seja buscada | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Ouvir rádio | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Manter Integridade de propriedade intelectual | :white_check_mark: | - | :x: | :x: | :x: | :x: | :x: | :white_check_mark: |
-| Compartilhar música | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
-| Ouvir playlist | :x: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :white_check_mark: |
-| Escolher qualidade de transmissão | :x: | - | :white_check_mark: | :x: | :x: | :x: | :x: | :white_check_mark: |
+| Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| Música seja buscada | :white_check_mark: | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Ouvir rádio | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Manter Integridade de propriedade intelectual | :white_check_mark: | - | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Compartilhar música | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
+| Ouvir playlist | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Escolher qualidade de transmissão | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
 | Ouvir músicas salvas | - | - | - | - | - | - | - | - |
-| Ouvir álbuns | :white_check_mark: | - | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
-| Ouvir artista | :white_check_mark: | - | :white_check_mark: | :x: |   | :white_check_mark: | :x: | :x: |
+| Ouvir álbuns | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
+| Ouvir artista | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: |   | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: |
 
 # Backward From
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
 | --- | ---- | ------------------ | --- | --- | --- | --- | --- |
 | 1 | Compartilhar playlist | Um usuário compartilha com outro usuário um conjunto de músicas | <ul><li>O usuário clica no botão &quot;Sua Biblioteca&quot;. </li><li>O usuário clica no botão &quot; Músicas&quot; </li><li>O usuário escolhe a música e seleciona a opção &quot; Compartilhar&quot; </li><li>O usuário escolhe um aplicativo para compartilhar</li><li>O usuário escolhe um usuário e compartilha a música</li></ul> | Funcional | Usuário | Backlog do produto | 1.0 |
 | 2 | Buscar música | Interação entre usuário e o sistema no qual o usuário procura uma música dentro da aplicação para escutar | <li>O usuário entra na aplicação.</li><li>O usuário acessa o menu de busca.</li><li>O usuário digita no campo de busca o nome da música que está procurando.</li><li>O sistema coleta resultados relevantes à partir da pesquisa realizada.</li><li>O usuário vê os resultados e vê se o que ele procura está na lista de resultados. | Funcional | Usuário | Especificação dos Casos de Uso | 1.0 |
-| 3 | Usabilidade do Spotify | Sinônimo de facilidade de uso. O sistema deve ser fácil de usar, o usuário deve ter maior produtividade, aprender mais rápido a usar, memorizar as operações ecometer menos erros. | <li>Acesso com outras redes sociais, </li><li>Compartilhamento, </li><li>Organização</li><li>Manter preferências </li><li>Experiência de usuário</li> | Não funcional | Usuário | NFR | 5.0 |
+| 3 | Usabilidade do Spotify | Sinônimo de facilidade de uso. O sistema deve ser fácil de usar, o usuário deve ter maior produtividade, aprender mais rápido a usar, memorizar as operações ecometer menos erros. | <li>Acesso com outras redes sociais, </li><li>Compartilhamento, </li><li>Organização</li><li>Manter preferências </li><li>Eballot_box_with_checkperiência de usuário</li> | Não funcional | Usuário | NFR | 5.0 |
 | 4 | Ouvir rádio | O usuário pode escolher um estilo musical e a aplicação, com base no gosto do usuário, escolhe músicas para serem ouvidas | <li>O usuário seleciona a opção rádio no menu principal do dispositivo.</li><li>O usuário seleciona uma rádio.</li><li>O usuário começa a ouvir as músicas.</li> | Funcional | Usuário | Especificação dos Casos de Uso | 1.0 |
 | 5 | Manter Integridade de propriedade intelectual | O sistema deve oferecer meios para manter os direitos de propriedade intelectual dos produtores de conteúdo | <li>Músicas criptografadas</li> | Não funcional | Produtor de conteúdo | NFR | 5.0 |
 | 6 | Compartilhar música | Um usuário deseja compartilhar uma música com outro usuário | <li>O usuário seleciona uma música em algum lugar na aplicação.</li><li>O usuário seleciona a opção compartilhar na música escolhida.</li><li>O usuário escolhe como irá compartilhar a música.</li><li>O usuário seleciona quem vai receber a música compartilhada.</li><li>O compartilhamento é finalizado.</li> | Funcional | Usuário | Especificação dos Casos de Uso | 1.0 |
