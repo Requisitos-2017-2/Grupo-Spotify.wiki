@@ -1,17 +1,17 @@
 # Forward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Compartilhar playlist | :ok: | - | :ok: | :x: | :ok: | :x: | :x: | :x: |
-| Buscar música | :ok: | :ok: | :ok: | :x: | :ok: | :ok: | :ok: | :ok: |
-| Usabilidade do Spotify | :ok: | :ok: | :x: | :x: | :x: | :ok: | :ok: | :ok: |
-| Ouvir rádio | :ok: | - | :ok: | :x: | :ok: | :ok: | :ok: | :ok: |
-| Manter Integridade de propriedade intelectual | :ok: | - | :x: | :x: | :x: | :x: | :x: | :ok: |
-| Compartilhar música | :ok: | - | :ok: | :x: | :ok: | :x: | :ok: | :ok: |
-| Ouvir playlist | :x: | - | :ok: | :x: | :ok: | :x: | :x: | :ok: |
-| Escolher qualidade de transmissão | :x: | - | :ok: | :x: | :x: | :x: | :x: | :ok: |
+| Compartilhar playlist | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |
+| Buscar música | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Ouvir rádio | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Manter Integridade de propriedade intelectual | :white_check_mark: | - | :x: | :x: | :x: | :x: | :x: | :white_check_mark: |
+| Compartilhar música | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| Ouvir playlist | :x: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :white_check_mark: |
+| Escolher qualidade de transmissão | :x: | - | :white_check_mark: | :x: | :x: | :x: | :x: | :white_check_mark: |
 | Ouvir músicas salvas | - | - | - | - | - | - | - | - |
-| Ouvir álbuns | :ok: | - | :ok: | :x: | :x: | :x: | :ok: | :ok: |
-| Ouvir artista | :ok: | - | :ok: | :x: |   | :ok: | :x: | :x: |
+| Ouvir álbuns | :white_check_mark: | - | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
+| Ouvir artista | :white_check_mark: | - | :white_check_mark: | :x: |   | :white_check_mark: | :x: | :x: |
 
 # Backward From
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
