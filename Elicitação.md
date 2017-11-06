@@ -93,6 +93,6 @@ Utilizamos outro formulário para a aplicação,apesar de não termos tido a qua
 ### 2.1.5. Evolução das ProtoPersonas
 
 ### 2.1.6. Análises
-Após cada frente ter feito as entrevistas,juntamos as 3 frentes e debatemos os resultados que cada frente chegou ,para tentar abrangir todas as frentes.Entendemos ao fim das entrevistas muito mais que somente requisitos,entendemos que o espotify focado em mobile e o em desktop são duas aplicações diferentes,fazendo com que tenhamos requisitos para cada plataforma ,pois cada uma tem requisitos diferentes,mesmo sendo a mesma aplicação.
+Após cada frente ter feito as entrevistas, juntamos as 3 frentes e debatemos os resultados que cada frente chegou, para tentar abrangir todas as frentes. Entendemos ao fim das entrevistas muito mais que somente requisitos, entendemos que o spotify focado em mobile e o em desktop são duas aplicações diferentes, fazendo com que tenhamos requisitos para cada plataforma, pois cada uma tem requisitos diferentes, mesmo sendo a mesma aplicação.
 
-### 2.1.7. MOSCOW - Proriorização
+### 2.1.7. MOSCOW - Priorização
