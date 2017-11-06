@@ -1,8 +1,8 @@
 # Forward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Compartilhar playlist | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |
-| Buscar música | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |
+| Música seja buscada | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Ouvir rádio | :white_check_mark: | - | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Manter Integridade de propriedade intelectual | :white_check_mark: | - | :x: | :x: | :x: | :x: | :x: | :white_check_mark: |
