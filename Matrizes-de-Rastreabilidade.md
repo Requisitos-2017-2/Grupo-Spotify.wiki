@@ -1,7 +1,6 @@
 # Forward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-<<<<<<< HEAD
 | Compartilhar playlist | :ok: | - | :ok: | :x: | :ok: | :x: | :x: | :x: |
 | Buscar música | :ok: | :ok: | :ok: | :x: | :ok: | :ok: | :ok: | :ok: |
 | Usabilidade do Spotify | :ok: | :ok: | :x: | :x: | :x: | :ok: | :ok: | :ok: |
@@ -10,16 +9,6 @@
 | Compartilhar música | :ok: | - | :ok: | :x: | :ok: | :x: | :ok: | :ok: |
 | Ouvir playlist | :x: | - | :ok: | :x: | :ok: | :x: | :x: | :ok: |
 | Escolher qualidade de transmissão | :x: | - | :ok: | :x: | :x: | :x: | :x: | :ok: |
-=======
-| Compartilhar playlist | :ok: | - | :check: | :x: | :check: | :x: | :x: | :x: |
-| Buscar música | :check: | :check: | :check: | :x: | :check: | :check: | :check: | :check: |
-| Usabilidade do Spotify | :check: | :check: | :x: | :x: | :x: | :check: | :check: | :check: |
-| Ouvir rádio | :check: | - | :check: | :x: | :check: | :check: | :check: | :check: |
-| Manter Integridade de propriedade intelectual | :check: | - | :x: | :x: | :x: | :x: | :x: | :check: |
-| Compartilhar música | :check: | - | :check: | :x: | :check: | :x: | :check: | :check: |
-| Ouvir playlist | :x: | - | :check: | :x: | :check: | :x: | :x: | :check: |
-| Escolher qualidade de transmissão | :x: | - | :check: | :x: | :x: | :x: | :x: | :check: |
->>>>>>> 01af0d696e5478a09d9119f6a272c1b79ba0b620
 | Ouvir músicas salvas | - | - | - | - | - | - | - | - |
 | Ouvir álbuns | :ok: | - | :ok: | :x: | :x: | :x: | :ok: | :ok: |
 | Ouvir artista | :ok: | - | :ok: | :x: |   | :ok: | :x: | :x: |
