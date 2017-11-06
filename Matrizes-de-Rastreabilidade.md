@@ -1,7 +1,7 @@
 # Foward From
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Compartilhar playlist | :check: | - | :check: | :x: | :check: | :x: | :x: | :x: |
+| Compartilhar playlist | :ok: | - | :check: | :x: | :check: | :x: | :x: | :x: |
 | Buscar música | :check: | :check: | :check: | :x: | :check: | :check: | :check: | :check: |
 | Usabilidade do Spotify | :check: | :check: | :x: | :x: | :x: | :check: | :check: | :check: |
 | Ouvir rádio | :check: | - | :check: | :x: | :check: | :check: | :check: | :check: |
