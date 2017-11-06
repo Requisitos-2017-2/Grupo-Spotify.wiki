@@ -21,7 +21,7 @@
   - [Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
   - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * **Ágil**
-  * [Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
+  * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
   * [Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
 
   * **Sprint 01**  
