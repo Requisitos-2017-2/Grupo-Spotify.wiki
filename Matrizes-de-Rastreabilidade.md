@@ -1,17 +1,18 @@
 # Forward From
-| Requisitos | Rich Picture | Argumentação | Cenários e Léballot_box_with_checkicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
+| Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
 | Música seja buscada | :white_check_mark: | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Usabilidade do Spotify | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Ouvir rádio | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Manter Integridade de propriedade intelectual | :white_check_mark: | - | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
-| Compartilhar música | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
-| Ouvir playlist | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
-| Escolher qualidade de transmissão | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
-| Ouvir músicas salvas | - | - | - | - | - | - | - | - |
-| Ouvir álbuns | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
-| Ouvir artista | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: |   | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: |
+| Rádio seja ouvida | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Integridade de Propriedade Intelectual | :white_check_mark: | - | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Música seja compartilhada | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
+| Playlist seja ouvida | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Qualidade de transmissão | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Qualidade de download | :ballot_box_with_check: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: |
+| Músicas sejam ouvidas | - | - | - | - | - | - | - | - |
+| Álbums sejam ouvidos| :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
+| Artistas sejam ouvidos | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: |   | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: |
 
 # Backward From
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
