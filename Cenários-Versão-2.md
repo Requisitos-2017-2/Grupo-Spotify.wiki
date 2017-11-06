@@ -8,8 +8,8 @@
 [Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/configurar-qualidade-de-download.png)
 
 #### Configurar Qualidade de Transmissão
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/configurar-qualidade-de-transmissão.png)
-[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/configurar-qualidade-de-transmissão.png)
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/configurar-qualidade-de-transmissao.png)
+[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/configurar-qualidade-de-transmissao.png)
 
 #### Curtir Música
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/cenariosv2/curtir-musica.png)
