@@ -16,8 +16,8 @@ Essa técnica descreve as interações de um ou mais usuários com o sistema, de
 [Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaLogin.png)
 
 ### Playlist
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaLogin.png)
-[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaLogin.png)
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaPlaylist.png)
+[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaPlaylist.png)
 
 ### Rádio
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaRádio.png)
