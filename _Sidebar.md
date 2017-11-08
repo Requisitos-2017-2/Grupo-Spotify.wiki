@@ -11,7 +11,7 @@
 #### Elicitação de Requisitos
 
 * [Planejamento da Elicitação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o)
-* [Resultados da Elicitação]()
+* [:x: Resultados da Elicitação]()
 
 #### Modelagem de Requisitos
 * **Inicial**  
@@ -27,7 +27,7 @@
   * **Sprint 01**  
     -[Planejamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Planejamento-Sprint-01)
   * **Sprint 02**  
-    -[Planejamento]()   
+    -[:x: Planejamento]()   
 
 * **Intencional**
 
