@@ -1,6 +1,6 @@
 ## Os Diagramas de Caso de Uso
-Uma das técnicas mais usadas para captar e representar os requisitos funcionais de um sistema é o uso de Casos de Uso e o Diagrama de Casos de Uso.
-Essa técnica descreve as interações de um ou mais usuários com o sistema, de certa forma representando uma narrativa sobre como o sistema é, ou virá, a ser utilizado.
+<p align="justify>Uma das técnicas mais usadas para captar e representar os requisitos funcionais de um sistema é o uso de Casos de Uso e o Diagrama de Casos de Uso.</p>
+<p align="justify>Essa técnica descreve as interações de um ou mais usuários com o sistema, de certa forma representando uma narrativa sobre como o sistema é, ou virá, a ser utilizado.</p>
 
 ## Diagramas de Ações Específicas
 ### Compartilhar
