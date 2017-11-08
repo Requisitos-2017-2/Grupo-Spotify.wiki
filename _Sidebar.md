@@ -6,7 +6,7 @@
 
 #### Pré-rastreabilidade
 
-* [Rich Picture e Argumentação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Pr%C3%A9-Rastreabilidade)
+* [:x: Rich Picture e Argumentação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Pr%C3%A9-Rastreabilidade)
 
 #### Elicitação de Requisitos
 
@@ -18,8 +18,8 @@
   - [Cenários e Léxicos](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-e-Lexicos)
 * **Tradicional**
   - [Diagrama de Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Diagramas-de-Casos-de-Uso)
-  - [Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
-  - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+  - [:x: Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+  - [:x: Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * **Ágil**
   * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
   * [Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
@@ -40,4 +40,4 @@
 
 * **Pós-Rastreabilidade**
 
-  * [Matrizes de Rastreabilidade](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade)
+  * [:x: Matrizes de Rastreabilidade](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade)
