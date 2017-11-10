@@ -127,7 +127,7 @@ Para ser possível do usuário entrar na aplicação, ele deve primeiro estar lo
 ## 3.3 Fluxos de Evento
 
 ### 3.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção rádio no menu principal do dispositivo.
+- O usuário seleciona a opção "rádio" no menu principal do dispositivo.
 - O usuário seleciona uma rádio.[FA01]
 - O usuário começa a ouvir as músicas.
 
@@ -178,7 +178,7 @@ Para poder usufruir da integração do Spotify com algumas redes sociais o usuá
 
 ### 4.3.1 Fluxo Básico
 - O usuário seleciona uma música em algum lugar na aplicação.
-- O usuário seleciona a opção compartilhar na música escolhida.
+- O usuário seleciona a opção "compartilhar" na música escolhida.
 - O usuário escolhe como irá compartilhar a música.[FA01]
 - O usuário seleciona quem vai receber a música compartilhada.
 - O compartilhamento é finalizado.
@@ -223,8 +223,8 @@ Para que seja possível o usuário usar uma playlist ele deve primeiro estar log
 ## 5.3 Fluxos de Evento
 
 ### 5.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Playlists.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Playlists".
 - O usuário abre a playlist selecionada.[FA01]
 - O usuário seleciona uma música.[FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas da playlist.
@@ -234,42 +234,42 @@ Para que seja possível o usuário usar uma playlist ele deve primeiro estar log
 #### 5.3.2.1 [FA01] – Criar playlist
 - No passo 3 do fluxo básico, o usuário seleciona o ícone de nota musical para criar playlists.
 - O usuário digita o nome da playlist.
-- O usuário seleciona a opção criar.
+- O usuário seleciona a opção "criar".
 - A playlist é criada com sucesso e o usuário retorna ao passo 3 do fluxo básico.
 
 #### 5.3.2.2 [FA02] – Compartilhar playlist
-- No passo 4 do fluxo básico, o usuário seleciona a opção de compartilhar a playlist.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - A playlist é compartilhada com sucesso.
 
 #### 5.3.2.3 [FA03] – Tornar playlist colaborativa
-- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist colaborativa.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "tornar playlist colaborativa".
 - A playlist se torna colaborativa.
 
 #### 5.3.2.4 [FA04] – Tornar playlist não colaborativa
-- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist não colaborativa.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "tornar playlist não colaborativa".
 - A playlist se torna não colaborativa.
 
 #### 5.3.2.5 [FA05] – Tornar playlist secreta
-- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist secreta.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "tornar playlist secreta".
 - A playlist se torna secreta.
 
 #### 5.3.2.6 [FA06] – Tornar playlist pública
-- No passo 4 do fluxo básico, o usuário seleciona a opção de tornar playlist pública.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "tornar playlist pública".
 - A playlist se torna pública.
 
 #### 5.3.2.7 [FA07] – Apagar playlist
-- No passo 4 do fluxo básico, o usuário seleciona a opção de apagar a playlist.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "apagar playlist".
 - A playlist é apagada.
 
 #### 5.3.2.8 [FA08] – Renomear playlist
-- No passo 4 do fluxo básico, o usuário seleciona a opção de renomear a playlist.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "renomear".
 - A playlist é renomeada.
 
 #### 5.3.2.9 [FA09] – Ir para a rádio da playlist
-- No passo 4 do fluxo básico, o usuário seleciona a opção de ir para a rádio da playlist.
+- No passo 4 do fluxo básico, o usuário seleciona a opção de "ir para a rádio da playlist".
 - O usuário visualiza a rádio da playlist.
 	 	 
 ### 5.3.3 Fluxos de Exceção
@@ -309,51 +309,51 @@ Para que seja possível o usuário ouvir uma música salva ele deve primeiro est
 ## 6.3 Fluxos de Evento
 
 ### 6.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Músicas.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Músicas".
 - O usuário seleciona uma música.[FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas salvas.
 
 ### 6.3.2 Fluxos Alternativos
 
 #### 6.3.2.1 [FA01] – Ouvir em ordem aleatória 
-- No passo 3 do fluxo básico, o usuário seleciona a opção ordem aleatória.
+- No passo 3 do fluxo básico, o usuário seleciona a opção "ordem aleatória".
 - O usuário começa a ouvir as músicas em ordem aleatória.
 
 #### 6.3.2.2 [FA02] – Baixar músicas 
-- No passo 3 do fluxo básico, o usuário seleciona a opção baixar.
+- No passo 3 do fluxo básico, o usuário seleciona a opção "baixar".
 - As músicas salvas são baixadas para o dispositivo do usuário.
 
 #### 6.3.2.3 [FA03] – Remover música 
-- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção remover.
+- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção "remover".
 - A música selecionada é removida da biblioteca.
 
 #### 6.3.2.4 [FA04] – Adicionar música à playlist
-- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção adicionar à playlist.
+- No passo 3 do fluxo básico, em uma música da lista o usuário seleciona a opção "adicionar à playlist".
 - O usuário seleciona a playlist desejada.
 - A música é adicionada à playlist.
 
 #### 6.3.2.5 [FA05] – Adicionar música à fila 
-- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção adicionar à fila.
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção 'adicionar à fila".
 - A música selecionada é adicionada á fila de reprodução.
 
 #### 6.3.2.6 [FA06] – Ver o álbum da música 
-- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ver o álbum.
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção "ver o álbum".
 - O usuário é redirecionado para o álbum a que a música selecionada pertence.
 
 #### 6.3.2.7 [FA07] – Ver o artista da música 
-- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ver o artista.
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção "ver o artista".
 - O usuário é redirecionado para o artista a que a música selecionada pertence.
 
 #### 6.3.2.8 [FA08] – Compartilhar a música 
-- No passo 3 do fluxo básico, o usuário seleciona a opção de compartilhar.
+- No passo 3 do fluxo básico, o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - A música é compartilhada com sucesso.
 
 #### 6.3.2.9 [FA09] – Ir para a rádio da música 
-- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção ir para a rádio da música.
+- No passo 3 do fluxo básico, em uma música específica o usuário seleciona a opção "ir para a rádio da música".
 - O usuário é redirecionado para a rádio a que a música selecionada pertence.
 	 	 
 ### 6.3.3 Fluxos de Exceção
@@ -393,8 +393,8 @@ Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar
 ## 7.3 Fluxos de Evento
 
 ### 7.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Álbuns.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Álbuns".
 - O usuário seleciona um álbum.[FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário seleciona uma música.
 - O usuário começa a ouvir as músicas do álbum.
@@ -402,43 +402,43 @@ Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar
 ### 7.3.2 Fluxos Alternativos
 
 #### 7.3.2.1 [FA01] – Salvar álbum completo 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção salvar álbum completo.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "salvar álbum completo".
 - O álbum é salvo por completo.
 
 #### 7.3.2.2 [FA02] – Baixar álbum 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção baixar.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "baixar".
 - O álbum é baixado para o dispositivo do usuário.
 
 #### 7.3.2.3 [FA03] – Remover álbum 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção remover.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "remover".
 - O álbum selecionado é removido.
 
 #### 7.3.2.4 [FA04] – Adicionar álbum à playlist
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção adicionar à playlist.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "adicionar à playlist".
 - O usuário seleciona a playlist desejada.
 - O álbum é adicionado à playlist.
 
 #### 7.3.2.5 [FA05] – Adicionar álbum à fila 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção adicionar à fila.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "adicionar à fila".
 - O álbum selecionado é adicionada á fila de reprodução.
 
 #### 7.3.2.6 [FA06] – Ir para o álbum completo 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção ir para o álbum completo.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "ir para o álbum completo".
 - O usuário é redirecionado para o álbum completo.
 
 #### 7.3.2.7 [FA07] – Ver o artista do álbum 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção ver o artista.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "ver o artista".
 - O usuário é redirecionado para o artista a que o álbum selecionado pertence.
 
 #### 7.3.2.8 [FA08] – Compartilhar o álbum 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção de compartilhar.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - O álbum é compartilhado com sucesso.
 
 #### 7.3.2.9 [FA09] – Ir para a rádio do álbum 
-- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção ir para a rádio do álbum.
+- No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "ir para a rádio do álbum".
 - O usuário é redirecionado para a rádio a que o álbum selecionado pertence.
 	 	 
 ### 7.3.3 Fluxos de Exceção
@@ -478,30 +478,30 @@ Para que seja possível o usuário selecionar um artista salvo ele deve primeiro
 ## 8.3 Fluxos de Evento
 
 ### 8.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Artistas.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Artistas".
 - O usuário seleciona um artista.[FA01][FA02][FA03][FA04]
 - O usuário é redirecionado para a página do artista.
 
 ### 8.3.2 Fluxos Alternativos
 
 #### 8.3.2.1 [FA01] – Baixar artista 
-- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção baixar.
+- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção "baixar".
 - As músicas do artista são baixadas para o dispositivo do usuário.
 
 #### 8.3.2.2 [FA02] – Ver o artista 
-- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção ver o artista.
+- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção "ver o artista".
 - O usuário é redirecionado para a página do artista.
 
 #### 8.3.2.3 [FA03] – Compartilhar o artista 
-- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção de compartilhar.
+- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - O artista é compartilhado com sucesso.
 
 #### 8.3.2.4 [FA04] – Ir para a rádio do artista 
-- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção ir para a rádio do artista.
+- No passo 3 do fluxo básico, em um artista específico o usuário seleciona a opção "ir para a rádio do artista".
 - O usuário é redirecionado para a rádio a que o artista selecionado pertence.
 	 	 
 ### 8.3.3 Fluxos de Exceção
@@ -541,8 +541,8 @@ Para que seja possível o usuário ouvir um podcast salvo ele deve primeiro esta
 ## 9.3 Fluxos de Evento
 
 ### 9.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Podcasts e Vídeos.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Podcasts e Vídeos".
 - O usuário seleciona um podcast.[FA01][FA02]
 - O usuário seleciona um episódio.[FA03][FA04][FA05]
 - O usuário ouve o podcast.
@@ -550,29 +550,29 @@ Para que seja possível o usuário ouvir um podcast salvo ele deve primeiro esta
 ### 9.3.2 Fluxos Alternativos
 
 #### 9.3.2.1 [FA01] – Remover podcast 
-- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção remover.
+- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção "remover".
 - O podcast é removido.
 
 #### 9.3.2.2 [FA02] – Compartilhar podcast 
-- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção de compartilhar.
+- No passo 3 do fluxo básico, em um podcast específico o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - O podcast é compartilhado com sucesso.
 
 #### 9.3.2.3 [FA03] – Baixar episódio do podcast 
-- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção baixar.
+- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção "baixar".
 - O episódio do podcast é baixado para o dispositivo do usuário.
 
 #### 9.3.2.4 [FA04] – Compartilhar episódio do podcast 
-- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção de compartilhar.
+- No passo 4 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção de "compartilhar".
 - O usuário seleciona a plataforma de compartilhamento.
 - O usuário seleciona quem deve receber o compartilhamento.
 - O usuário confirma o compartilhamento.
 - O episódio do podcast é compartilhado com sucesso.
 
 #### 9.3.2.5 [FA05] – Adicionar episódio do podcast á fila 
-- No passo 3 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção adicionar à fila.
+- No passo 3 do fluxo básico, em um episódio específico do podcast o usuário seleciona a opção "adicionar à fila".
 - O episódio do podcast é adicionado á fila de reprodução.
 	 	 
 ### 9.3.3 Fluxos de Exceção
@@ -612,8 +612,8 @@ Para que seja possível o usuário ouvir uma estação salva ele deve primeiro e
 ## 10.3 Fluxos de Evento
 
 ### 10.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Estações.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Estações".
 - O usuário seleciona uma estação.[FA01][FA02][FA03]
 - O usuário seleciona uma música da estação.
 - O usuário ouve a estação.
@@ -621,15 +621,15 @@ Para que seja possível o usuário ouvir uma estação salva ele deve primeiro e
 ### 10.3.2 Fluxos Alternativos
 
 #### 10.3.2.1 [FA01] – Parar de seguir estação 
-- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção parar de seguir.
+- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção "parar de seguir".
 - O usuário deixa de seguir a estação.
 
 #### 10.3.2.2 [FA02] – Ir para playlist da estação 
-- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção ir para playlist.
+- No passo 3 do fluxo básico, em uma estação específica o usuário seleciona a opção "ir para playlist".
 - O usuário é redirecionado para a playlist da estação.
 
 #### 10.3.2.3 [FA03] – Criar nova estação 
-- No passo 3 do fluxo básico, o usuário seleciona a opção criar nova estação.
+- No passo 3 do fluxo básico, o usuário seleciona a opção "criar nova estação".
 - O usuário seleciona o campo buscar estações.
 - O usuário digita a estação.
 - O usuário pesquisa a estação.
@@ -673,8 +673,8 @@ Para que seja possível o usuário ouvir um daily mix ele deve primeiro estar lo
 ## 11.3 Fluxos de Evento
 
 ### 11.3.1 Fluxo Básico	 	 	
-- O usuário seleciona a opção Sua Biblioteca.
-- O usuário seleciona a opção Seu Daily Mix.
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Seu Daily Mix".
 - O usuário seleciona um daily mix.
 - O usuário seleciona uma música do daily mix.[FA01][FA02][FA03]
 - O usuário ouve o daily mix.
@@ -682,15 +682,15 @@ Para que seja possível o usuário ouvir um daily mix ele deve primeiro estar lo
 ### 11.3.2 Fluxos Alternativos
 
 #### 11.3.2.1 [FA01] – Ouvir daily mix sequencialmente 
-- No passo 4 do fluxo básico, o usuário seleciona a opção play.
+- No passo 4 do fluxo básico, o usuário seleciona a opção "play".
 - O usuário ouve o daily mix sequencialmente.
 
 #### 11.3.2.2 [FA02] – Pausar daily mix 
-- No passo 4 do fluxo básico, o usuário seleciona a opção pausar.
+- No passo 4 do fluxo básico, o usuário seleciona a opção "pausar".
 - O usuário pausa a música no daily mix.
 
 #### 11.3.2.3 [FA03] – Ver todos os mixes
-- No passo 4 do fluxo básico, o usuário seleciona a opção ver todos os mixes.
+- No passo 4 do fluxo básico, o usuário seleciona a opção "ver todos os mixes".
 - O usuário é redirecionado para o passo 3 do fluxo básico.
 	 	 
 ### 11.3.3 Fluxos de Exceção
@@ -707,4 +707,68 @@ Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baix
 Conta gratuita em que os usuários possuem conta com algumas limitações.	
 
 ## 11.5 Requisitos Especiais
+Não há.
+
+# 12. Caso de Uso 12
+
+## 12.1 Descrição
+
+| Nome | Descrição UC | Atores |
+|:----:|:------------:|:------:|
+| Filtrar | O usuário pode escolher filtrar conteúdo salvo na biblioteca | Usuário |
+
+## 12.2 Condições
+
+### 12.2.1 Pré Condições
+
+#### 12.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+Para que seja possível o usuário filtrar conteúdo na biblioteca ele deve possuir conexão com a internet.
+
+#### 12.2.1.2 Pré Condição 02 - Usuário deve estar logado
+Para que seja possível o usuário filtrar conteúdo na biblioteca ele deve primeiro estar logado em uma conta válida.
+
+## 12.3 Fluxos de Evento
+
+### 12.3.1 Fluxo Básico	 	 	
+- O usuário seleciona a opção "Sua Biblioteca".
+- O usuário seleciona a opção "Músicas".[FA01][FA02]
+- O usuário seleciona o campo "Filtrar".
+- O usuário digita o parâmetro de filtragem.
+- O usuário submete a filtragem.
+- O usuário encontra a(s) música(s) que buscava.[FA3]
+
+### 12.3.2 Fluxos Alternativos
+
+#### 12.3.2.1 [FA01] – Filtrar Álbuns 
+- No passo 2 do fluxo básico, o usuário seleciona a opção "Álbuns".
+- O usuário seleciona o campo "Filtrar".
+- O usuário digita o parâmetro de filtragem.
+- O usuário submete a filtragem.
+- O usuário encontra o(s) álbum(s) que buscava.
+
+#### 12.3.2.2 [FA02] – Filtrar Artistas 
+- No passo 2 do fluxo básico, o usuário seleciona a opção "Artistas".
+- O usuário seleciona o campo "Filtrar".
+- O usuário digita o parâmetro de filtragem.
+- O usuário submete a filtragem.
+- O usuário encontra o(s) artista(s) que buscava.
+
+#### 12.3.2.3 [FA03] – Nenhum resultado encontrado 
+- No passo 6 do fluxo básico, o usuário não obtém nenhum resultado.
+- O sistema exibe a mensagem: "Nenhum resultado encontrado".
+	 	 
+### 12.3.3 Fluxos de Exceção
+
+#### 12.3.3.1 [FE01] – Falha de conexão
+- Em qualquer passo do fluxo básico em que o usuário perca sua conexão com a internet um aviso será mostrado em tela para que o usuário refaça sua conexão.
+
+## 12.4 Regras de Negócio
+
+### 12.4.1 [RN01] Conta Premium	
+Conta paga em que o usuário ganha acesso a uma funcionalidade específica, baixar conteúdo para o dispositivo.
+
+### 12.4.2 [RN02] Conta Free
+Conta gratuita em que os usuários possuem conta com algumas limitações.	
+
+## 12.5 Requisitos Especiais
 Não há.
