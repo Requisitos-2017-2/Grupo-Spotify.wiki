@@ -1,4 +1,4 @@
-# Forward From
+# Forward From Versão 1
 | Requisitos | Rich Picture | Argumentação | Cenários e Léxicos | Diagrama UC | Especificação UC  | Especificação Suplementar | iStar | NFR Framework |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Playlist seja compartilhada| :white_check_mark: | - | :white_check_mark: | :white_check_mark: | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
@@ -15,7 +15,7 @@
 | Álbums sejam ouvidos| :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
 | Artistas sejam ouvidos | :white_check_mark: | - | :white_check_mark: | :ballot_box_with_check: |   | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: |
 
-# Backward From
+# Backward From Versão 1
 | Cód. | Nome | Descrição | Critérios de Aceitação | Tipo | Quem solicitou | Documento fonte | Versão |
 | --- | ---- | ------------------ | --- | --- | --- | --- | --- |
 | 1 | Compartilhar playlist | Um usuário compartilha com outro usuário um conjunto de músicas | <ul><li>O usuário clica no botão &quot;Sua Biblioteca&quot;. </li><li>O usuário clica no botão &quot; Músicas&quot; </li><li>O usuário escolhe a música e seleciona a opção &quot; Compartilhar&quot; </li><li>O usuário escolhe um aplicativo para compartilhar</li><li>O usuário escolhe um usuário e compartilha a música</li></ul> | Funcional | Usuário | Backlog do produto | 1.0 |
