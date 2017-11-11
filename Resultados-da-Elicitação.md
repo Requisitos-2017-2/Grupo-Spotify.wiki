@@ -10,8 +10,21 @@
 
 |Prioridade|Id|Descrição|Comentários|Valor do Negócio|
 |----------|:-----:|:-----:|:-----:|:-----:|
-||1||||
-||2||||
-||3||||
-||4||||
-||5||||
+|Alta|1|**Como** um usuário do Spotify **gostaria** de pesquisar por músicas **para** escutar as músicas que prefiro.|Funcionalidade indispensável, pois os usuários precisam encontrar as músicas que gostam|Must Have|
+|Alta|2|**Como** usuário do spotify **gostaria** de criar playlists de músicas **para** possuir uma lista com as músicas que gosto.|Funcionalidade indispensável, pois os usuários querem ter uma lista com as músicas favoritas|Must Have|
+|Alta|3|**Como** usuário do spotify **gostaria** de salvar músicas **para** escutar músicas sem a necessidade de conexão com internet.|Funcionalidade indispensável para que os usuários utilizem os aplicativos sem necessidade de internet.|Must Have|
+|Média|4|**Como** usuário do spotify **gostaria** de escutar rádios de músicas **para** conhecer novas músicas dos gêneros que gosto.||Could Have|
+|Alta|5|**Como** usuário do spotify **gostaria** de compartilhar minhas playlists **para** que meus amigos possam ver minhas playlists favoritas.||Should Have|
+|Alta|6|**Como** usuário do spotify **gostaria** de compartilhar minhas músicas **para** que meus amigos possam ver minhas músicas favoritas.||Should Have|
+|Alta|7|**Como** usuário do spotify **gostaria** de salvar álbuns **para** que eu possa ouvir músicas de um mesmo álbum.||Must Have|
+|Alta|8|**Como** usuário do spotify **gostaria** de compartilhar meus álbuns **para** que meus amigos possam ver meus álbuns favoritos.||Should Have|
+|Alta|9|**Como** usuário do spotify **gostaria** de salvar artistas **para** que eu possa encontrar músicas dos meus artistas favoritos.||Must Have|
+|Alta|10|**Como** usuário do spotify **gostaria** de compartilhar artistas **para** que meus amigos possam ver meus artistas favoritos.||Should Have|
+|Média|11|**Como** usuário do spotify **gostaria** de criar estações **para** que eu possa ouvir músicas baseadas nos estilos que gosto.||Could Have|
+|Média|12|**Como** usuário do spotify **gostaria** de compartilhar estações **para** que meus amigos possam ver músicas de estilos musicais que gosto.||Could Have|
+|Média|13|**Como** usuário do spotify **gostaria** salvar podcasts **para** que eu possa ouvir informações sobre conteúdos que gosto.||Could Have|
+|Média|14|**Como** usuário do spotify **gostaria** de compartilhar podcasts **para** que meus amigos possam ver meus podcasts favoritos.||Could Have|
+|Alta|15|**Como** usuário do spotify **gostaria** de receber sugestões de músicas **para** que eu possa encontrar novas músicas dos gêneros que gosto.||Must Have|
+|Alta|16|**Como** usuário do spotify **gostaria** de possuir um preço acessível **para** que eu possa ter acesso ao conteúdo *premium* disponível.||Must Have|
+|Alta|17|**Como** usuário do spotify **gostaria** encontrar músicas com boa qualidade de áudio **para** que eu possa escutá-las de forma satisfatória.||Must Have|
+|Alta|18|**Como** usuário do spotify **gostaria** de utilizar o aplicativo em diferentes plataformas **para** que eu possa usufruir do conteúdo disponível em diferentes ambientes.||Must Have|
