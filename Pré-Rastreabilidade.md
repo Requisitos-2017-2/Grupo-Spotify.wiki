@@ -74,7 +74,7 @@ Abaixo as soluções do modelo argumentativo desenvolvidas pelo time:
 ## Versão 1.3
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/args_3.jpg">
 
-##Versão 1.4
+## Versão 1.4
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/args_4.jpg">
 
 ## Referências
