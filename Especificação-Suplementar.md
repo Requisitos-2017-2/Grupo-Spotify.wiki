@@ -50,13 +50,13 @@
 # 1. Introdução
 
 ## 1.1 Finalidade
-Este documento tem como finalidade descrever as especificações suplementares do aplicativo spotify, definindo requisitos não funcionais que não são identificáveis em casos de uso. O documento possui descrições de usabilidade, performance, além de suportabilidade do spotify.
+Este documento tem como finalidade descrever as especificações suplementares do aplicativo Spotify, definindo requisitos não funcionais que não são identificáveis em casos de uso. O documento possui descrições de usabilidade, performance, além de suportabilidade do Spotify, de maneira a capturar os requisitos de sistema que não foram identificados imediatamente nos Casos de Uso. Entre estes requisitos estão incluídos: Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade,confiabilidade, desempenho e suportabilidade e outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
 
 ## 1.2 Escopo
-O artefato documenta requisitos não funcionais a serem supridos pela aplicação Spotify, abrangendo assuntos relacionados a funcionalidades não utilizáveis como usabilidade, confiabilidade, desempenho e interfaces.
+O artefato documenta requisitos não funcionais a serem supridos pela aplicação Spotify, abrangendo assuntos relacionados a funcionalidades não utilizáveis como usabilidade, confiabilidade, desempenho e interfaces. O objetivo do Spotify é disponibilizar conteúdo musical digitalmente de maneira que seus usuários posam ter acesso.
 
 ## 1.3 Definições, Acrônimos e Abreviações
-- UC - casos de uso
+- UC - Casos de Uso
 
 ## 1.4 Referências
 
@@ -88,7 +88,9 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 
 ## 4.1 Facilidade de Uso
 
-O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
+A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários tenham acesso ao conteúdo da aplicação facilmente. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
+
+Essa premissa é praticamente padrão em qualquer aplicação, e no Spotify não é diferente, já que através dos [questionários](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o#112-question%C3%A1rios-e-guia) que foram aplicados identificamos que o sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
 ![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
 **Início desktop**
@@ -96,10 +98,11 @@ O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário
 ![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
 **Início mobile**
 
-
 ## 4.2 Interface Gráfica
 
-A interface do sistema apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
+Temos que a aplicação deverá apresentar: Facilidade de uso. A interface de usuário ser desenvolvida levando em consideração as melhores práticas sobre UI/UX. A interface de usuário deve ser responsiva e adaptável a dispositivos móveis. A interface de usuário em dispositivos móveis deve conter apenas funcionalidades que não necessitem de muita interação do desenvolvedor. 
+
+Com relação a interface do sistema, podemos ver que esta apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
 
 ![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)  
 **Barra de navegação em aparelhos móveis**
