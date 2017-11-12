@@ -7,7 +7,7 @@ _Este repositório se propões a realizar a fases de levantamento dos requisitos
 | :-----: | :----: | :----: |
 | André de Sousa Costa Filho | andre.filho001@outlook.com | [andre-filho](https://github.com/andre-filho) | 
 | Matheus Batista Silva|matheusbattista@hotmail.com | [matheusbsilva](https://github.com/matheusbsilva)|
-| Álax de Carvalho Alves | alaxallves@gmail.com | [alaxalves](https://github.com/alaxalves) |
+| :shipit: Álax de Carvalho Alves | alaxallves@gmail.com | [alaxalves](https://github.com/alaxalves) |
 | Filipe Coelho Hilário Barcelos | filipekn4@gmail.com | [FilipeKN4](https://github.com/FilipeKN4) |
 | Igor Araujo de Sousa | igotaraujo97@gmail.com | [zero101010](https://github.com/zero101010) |
 | Guilherme Willer | guilhermewiller@gmail.com | [guigawiller](https://github.com/guigawiller) |
@@ -19,7 +19,7 @@ _Este repositório se propões a realizar a fases de levantamento dos requisitos
 | Prof. Dr. Maurício Serrano | serr.mau@gmail.com |
 | Prof. Dra. Milene Serrano | mileneserrano@unb.br |
 
-## :shipit:¯\_(ツ)_/¯  Mas o que é Spotify?  ¯\_(ツ)_/¯ 
+## ¯\_(ツ)_/¯  Mas o que é Spotify?  ¯\_(ツ)_/¯ 
 
 Spotify é um serviço de _streaming_ de música, podcast e vídeo que foi lançado oficialmente em 7 de outubro de 2008. Ele é desenvolvido pela startup Spotify AB na Suécia. Ele fornece conteúdo protegido provido de restrição de gestão de direitos digitais de gravadoras e empresas de mídia. O Spotify é um serviço _freemium_, ou seja, possui recursos básicos que são gratuitos(_free_) com propagandas ou limitações, enquanto recursos adicionais, como qualidade de transmissão aprimorada e downloads de música, são oferecidos para assinaturas pagas(_premium_).
 
