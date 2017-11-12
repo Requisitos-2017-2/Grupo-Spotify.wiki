@@ -6,15 +6,14 @@
   - [1.1.3. Entrevistas](#113-entrevistas)
   - [1.1.4. Análises](#114-an%C3%A1lises)
   - [1.1.5. BrainStorming](#115-brainstorming)
-  - [1.1.6. ProtoPersonas](#116-protopersonas)
 - [2.1 Relatório Descritivo - Semana 2](#21-relat%C3%B3rio-descritivo---semana-2)
   - [2.1.1. Planejamento](#211-planejamento)
   - [2.1.2. Entrevista - Usuário](#212-entrevista---usu%C3%A1rio)
   - [2.1.3. Entrevista - Aplicação](#213-entrevista---aplica%C3%A7%C3%A3o)
   - [2.1.4. Entrevista - Artista](#214-entrevista---artista)
-  - [2.1.5. Evolução das ProtoPersonas](#215-evolu%C3%A7%C3%A3o-das-protopersonas)
+  - [2.1.5. ProtoPersonas](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/_edit#215-protopersonas)
   - [2.1.6. Análises](#216-an%C3%A1lises)
-  - [2.1.7. MOSCOW - Priorização](#217-moscow---prorioriza%C3%A7%C3%A3o)
+  - [2.1.7. MOSCOW - Priorização](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o#217-moscow---prioriza%C3%A7%C3%A3o)
 
 # 1. Cronograma
 |Data|Atividades Previstas|
@@ -144,12 +143,6 @@ _Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups,
 
 Em nosso projeto, os requisitos coletados previamente serão utilizados por cada membro do time para que possam propor possíveis novas funcionalidades para o aplicativo Spotify, essas proposições serão realizadas através de uma sessão de BrainStorming.
 
-### 1.1.6 ProtoPersonas
-
-Inicialmente, as _personas_ são um personagem fictício criado para representar os diferentes perfis de usuários que temos, para que nos ajude a guiar as decisões do projeto construindo um produto muito mais direcionado para nosso público. No entanto, temos que esse é um processo custoso e muitas vezes trabalhoso demais. Assim, temos uma variante mais simples da _persona_, a _proto-persona_. Para se fazer uma proto-persona, podemos montar o layout da sua proto-persona da maneira que desejarmos, mas é interessante que abranja os seguintes tópicos: Quem é esse usuário e como ele é (personalidade), Alguns comportamentos, Informações demográficas como idade e profissão e suas necessidades e/ou objetivos por exemplo.
-
-Abaixo alguns exemplos dos modelos desenvolvidos pelo time:
-
 ## 2.1. Relatório Descritivo - Semana 2
 
 ### 2.1.1. Planejamento
@@ -204,15 +197,18 @@ Abaixo os resultados obtidos através do formulário:
 ![Plataformas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/plataformas.png)
 ![Nova funcionalidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/sugestao.png)
 
-### 2.1.5. Evolução das ProtoPersonas
+### 2.1.5. ProtoPersonas
+Inicialmente, as _personas_ são um personagem fictício criado para representar os diferentes perfis de usuários que temos, para que nos ajude a guiar as decisões do projeto construindo um produto muito mais direcionado para nosso público. No entanto, temos que esse é um processo custoso e muitas vezes trabalhoso demais. Assim, temos uma variante mais simples da _persona_, a _proto-persona_. Para se fazer uma proto-persona, podemos montar o layout da sua proto-persona da maneira que desejarmos, mas é interessante que abranja os seguintes tópicos: Quem é esse usuário e como ele é (personalidade), Alguns comportamentos, Informações demográficas como idade e profissão e suas necessidades e/ou objetivos por exemplo.
 
-#### 2.1.5.1 Maria
+Seguem abaixo as ProtoPersonas criadas pelo grupo:
+
+#### Maria
 ![Maria](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/maria.png)
 
-#### 2.1.5.2 Jair
+#### Jair
 ![Jair](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/jair.png)
 
-#### 2.1.5.3 Braulia
+#### Braulia
 ![Braulia](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/braulia.png)
 
 ### 2.1.6. Análises
@@ -227,21 +223,21 @@ MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se
 |Alta|2|**Como** usuário do spotify **gostaria** de criar playlists de músicas **para** possuir uma lista com as músicas que gosto.|Funcionalidade indispensável, pois os usuários querem ter uma lista com as músicas favoritas.|Must Have|
 |Alta|3|**Como** usuário do spotify **gostaria** de salvar músicas **para** escutar músicas sem a necessidade de conexão com internet.|Funcionalidade indispensável para que os usuários escutem músicas sem a necessidade de pesquisá-las sempre.|Must Have|
 |Média|4|**Como** usuário do spotify **gostaria** de escutar rádios de músicas **para** conhecer novas músicas dos gêneros que gosto.||Could Have|
-|Alta|5|**Como** usuário do spotify **gostaria** de compartilhar minhas playlists **para** que meus amigos possam ver minhas playlists favoritas.|Funcionalidade muito importante, pois os usuários querem compartilhar playlists de músicas entre si.|Should Have|
-|Alta|6|**Como** usuário do spotify **gostaria** de compartilhar minhas músicas **para** que meus amigos possam ver minhas músicas favoritas.|Funcionalidade muito importante, pois os usuários querem compartilhar músicas entre si.|Should Have|
+|Alta|5|**Como** usuário do spotify **gostaria** de compartilhar minhas playlists **para** que meus amigos possam ver minhas playlists favoritas.|Funcionalidade importante, pois os usuários querem compartilhar playlists de músicas entre si.|Should Have|
+|Alta|6|**Como** usuário do spotify **gostaria** de compartilhar minhas músicas **para** que meus amigos possam ver minhas músicas favoritas.|Funcionalidade importante, pois os usuários querem compartilhar músicas entre si.|Should Have|
 |Alta|7|**Como** usuário do spotify **gostaria** de salvar álbuns **para** que eu possa ouvir músicas de um mesmo álbum.|Funcionalidade indispensável para que os usuários possam escutar seus álbuns de músicas favoritos sem a necessidade de pesquisá-los sempre.|Must Have|
-|Alta|8|**Como** usuário do spotify **gostaria** de compartilhar meus álbuns **para** que meus amigos possam ver meus álbuns favoritos.|Funcionalidade muito importante, pois os usuários querem compartilhar áĺbuns de músicas entre si.|Should Have|
+|Alta|8|**Como** usuário do spotify **gostaria** de compartilhar meus álbuns **para** que meus amigos possam ver meus álbuns favoritos.|Funcionalidade importante, pois os usuários querem compartilhar áĺbuns de músicas entre si.|Should Have|
 |Alta|9|**Como** usuário do spotify **gostaria** de salvar artistas **para** que eu possa encontrar músicas dos meus artistas favoritos.|Funcionalidade indispensável para que os usuários possam encontrar seus artistas favoritos sem a necessidade de pesquisá-los sempre|Must Have|
-|Alta|10|**Como** usuário do spotify **gostaria** de compartilhar artistas **para** que meus amigos possam ver meus artistas favoritos.||Should Have|
+|Alta|10|**Como** usuário do spotify **gostaria** de compartilhar artistas **para** que meus amigos possam ver meus artistas favoritos.|Funcionalidade importante, pois os usuários querem compartilhar seus artistas favoritos entre si.|Should Have|
 |Média|11|**Como** usuário do spotify **gostaria** de criar estações **para** que eu possa ouvir músicas baseadas nos estilos que gosto.||Could Have|
 |Média|12|**Como** usuário do spotify **gostaria** de compartilhar estações **para** que meus amigos possam ver músicas de estilos musicais que gosto.||Could Have|
 |Média|13|**Como** usuário do spotify **gostaria** salvar podcasts **para** que eu possa ouvir informações sobre conteúdos que gosto.||Could Have|
-|Média|14|**Como** usuário do spotify **gostaria** de compartilhar podcasts **para** que meus amigos possam ver meus podcasts favoritos.||Could Have|
-|Alta|15|**Como** usuário do spotify **gostaria** de receber sugestões de músicas **para** que eu possa encontrar novas músicas dos gêneros que gosto.||Must Have|
-|Alta|16|**Como** usuário do spotify **gostaria** de possuir um preço acessível **para** que eu possa ter acesso ao conteúdo *premium* disponível.||Must Have|
-|Alta|17|**Como** usuário do spotify **gostaria** encontrar músicas com boa qualidade de áudio **para** que eu possa escutá-las de forma satisfatória.||Must Have|
-|Alta|18|**Como** usuário do spotify **gostaria** de utilizar o aplicativo em diferentes plataformas **para** que eu possa usufruir do conteúdo disponível em diferentes ambientes.||Must Have|
-|Alta|19|**Como** usuário do spotify **gostaria** encontrar músicas de diferentes épocas **para** que eu possa usufruir do conteúdo de artistas variados.||Must Have|
+|Baixa|14|**Como** usuário do spotify **gostaria** de compartilhar podcasts **para** que meus amigos possam ver meus podcasts favoritos.||Want Have|
+|Alta|15|**Como** usuário do spotify **gostaria** de receber sugestões de músicas **para** que eu possa encontrar novas músicas dos gêneros que gosto.|Funcionalidade indispensável, pois os usuários tem um grande interesse de conhecer novas músicas.|Must Have|
+|Alta|16|**Como** usuário do spotify **gostaria** de possuir um preço acessível **para** que eu possa ter acesso ao conteúdo *premium* disponível.|Requisito indispensável, pois as mais variadas classes de usuários querem ter acesso ao melhor conteúdo da aplicação.|Must Have|
+|Alta|17|**Como** usuário do spotify **gostaria** encontrar músicas com boa qualidade de áudio **para** que eu possa escutá-las de forma satisfatória.|Requisito indispensável, pois os usuários querem escutar suas músicas favoritas com a melhor qualidade possível.|Must Have|
+|Alta|18|**Como** usuário do spotify **gostaria** de utilizar o aplicativo em diferentes plataformas **para** que eu possa usufruir do conteúdo disponível em diferentes ambientes.|Requisito indispensável, pois os usuários escutam músicas nos mais variados dispositivos e locais.|Must Have|
+|Alta|19|**Como** usuário do spotify **gostaria** encontrar músicas de diferentes épocas **para** que eu possa usufruir do conteúdo de artistas variados.|Requisito indispensável para que os mais variados tipos de usuário possam usufruir da aplicação com seus diferentes gostos musicais.|Must Have|
 |Alta|20|**Como** usuário do spotify **gostaria** de baixar músicas para o dispositivo **para** escutar músicas sem a necessidade de conexão com internet.|Funcionalidade indispensável para que os usuários possam escutar músicas em qualquer lugar sem conexão com internet.|Must Have|
 
 
