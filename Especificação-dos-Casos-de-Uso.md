@@ -8,10 +8,10 @@
 
 ## 1.2 Condições
 
-### 1.2.1 Pré Condições
+### 1.2.1 Pré-Condições
 
-#### 1.2.1.1 Pré Condição 01 - Possuir conta na aplicação
-- Para ser possível entrar na conta, o usuário deve ter se cadastrado e ter ativado a conta préviamente.
+#### 1.2.1.1 Pré-Condição 01 - Possuir conta na aplicação
+- Para ser possível entrar na conta, o usuário deve ter se cadastrado e ter ativado a conta previamente.
 
 ## 1.3 Fluxos de Evento
 
@@ -19,7 +19,7 @@
 
 - Usuário entra na aplicação.
 - Na tela inicial, o sistema apresenta o formulário de login.
-- O usuário digita seu login, senha e submete o formulário.[FA01]
+- O usuário digita seu login, senha e submete o formulário. [FA01]
 - O usuário entra na aplicação.
 
 ### 1.3.2 Fluxos Alternativos
@@ -29,8 +29,8 @@
 - No passo 3 do Fluxo Básico, o usuário percebe que esqueceu a senha.
 - O usuário utiliza o botão “esqueci minha senha”.
 - O usuário é redirecionado para o site do Spotify
-- O usuário no formulário apresentado no site digita o nome de usuário ou o endereço de email cadastrado e submete o formulário..
-- O sistema envia um email com um link para redefinição da senha.
+- O usuário no formulário apresentado no site digita o nome de usuário ou o endereço de e-mail cadastrado e submete o formulário..
+- O sistema envia um e-mail com um link para redefinição da senha.
 - O usuário acessa o link e redefine a senha.
 - O usuário volta ao passo 3 do Fluxo Básico.
 
@@ -53,15 +53,15 @@ Não há.
 		
 ## 2.2 Condições
 
-### 2.2.1 Pré Condições
+### 2.2.1 Pré-Condições
 
-#### 2.2.1.1 Pré Condição 01 - Música disponível offline ou conexão com Internet
+#### 2.2.1.1 Pré-Condição 01 - Música disponível offline ou conexão com Internet
 
-Para ser possível do usuário procurar a música que deseja escutar é necessário que seu dispositivo possua conexão ativa com a internet ou, no caso de possuir uma conta Premium, ter a música baixada previamente no dispositivo.
+Para ser possível de o usuário procurar a música que deseja escutar é necessário que seu dispositivo possua conexão ativa com a internet ou, no caso de possuir uma conta Premium, ter a música baixada previamente no dispositivo.
 
 #### 2.2.1.2 Pré Condição 02 - Usuário Deve Estar Logado
 
-Para ser possível do usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
+Para ser possível de o usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
 
 ### 2.2.2 Pós Condições
 
@@ -74,7 +74,7 @@ O usuário encontra a música que procurava.
 - O usuário entra na aplicação.
 - O usuário acessa o menu de busca.
 - O usuário digita no campo de busca o nome da música que está procurando.
-- O sistema coleta resultados relevantes à partir da pesquisa realizada.[FA01][FA02][FE01]
+- O sistema coleta resultados relevantes a partir da pesquisa realizada. [FA01][FA02][FE01]
 - O usuário vê	os resultados e vê se o que ele procura está na lista de resultados.
 
 ### 2.3.2 Fluxos Alternativos
@@ -112,23 +112,23 @@ Não há.
 
 | Nome | Descrição UC | Atores |
 |:----:|:------------:|:------:|
-| Ouvir rádio | O usuário pode escolher um estilo musical e a aplicação, com base no gosto do usuário, escolhe músicas para serem ouvidas | Usuário |
+| Ouvir rádio | O usuário pode escolher um estilo musical e a aplicação, com base no gosto do usuário, escolhe músicas para serem ouvidas. | Usuário |
 
 ## 3.2 Condições
 
-### 3.2.1 Pré Condições
+### 3.2.1 Pré-Condições
 
-#### 3.2.1.1 Pré Condição 01 - Conexão com Internet
+#### 3.2.1.1 Pré-Condição 01 - Conexão com Internet
 É necessário que seu dispositivo possua conexão ativa com a internet.
 
 #### 3.2.1.2 Pré Condição 02 - Usuário deve estar logado
-Para ser possível do usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
+Para ser possível de o usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
 
 ## 3.3 Fluxos de Evento
 
 ### 3.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "rádio" no menu principal do dispositivo.
-- O usuário seleciona uma rádio.[FA01]
+- O usuário seleciona uma rádio. [FA01]
 - O usuário começa a ouvir as músicas.
 
 ### 3.3.2 Fluxos Alternativos
@@ -164,10 +164,10 @@ Não há.
 
 ## 4.2 Condições
 
-### 4.2.1 Pré Condições
+### 4.2.1 Pré-Condições
 
-#### 4.2.1.1 Pré Condição 01 - Usuário deve estar logado
-Para ser possível do usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
+#### 4.2.1.1 Pré-Condição 01 - Usuário deve estar logado
+Para ser possível de o usuário entrar na aplicação, ele deve primeiro estar logado em uma conta válida.
 
 ### 4.2.2 Pós Condições
 
@@ -225,7 +225,7 @@ Para que seja possível o usuário usar uma playlist ele deve primeiro estar log
 ### 5.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Playlists".
-- O usuário abre a playlist selecionada.[FA01]
+- O usuário abre a playlist selecionada. [FA01]
 - O usuário seleciona uma música.[FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas da playlist.
 
@@ -298,12 +298,12 @@ Não há.
 
 ## 6.2 Condições
 
-### 6.2.1 Pré Condições
+### 6.2.1 Pré-Condições
 
-#### 6.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 6.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário ouvir uma música salva ele deve possuir conexão com a internet, a menos que ele tenha baixado as músicas.
 
-#### 6.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 6.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário ouvir uma música salva ele deve primeiro estar logado em uma conta válida.
 
 ## 6.3 Fluxos de Evento
@@ -311,7 +311,7 @@ Para que seja possível o usuário ouvir uma música salva ele deve primeiro est
 ### 6.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Músicas".
-- O usuário seleciona uma música.[FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
+- O usuário seleciona uma música. [FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário começa a ouvir as músicas salvas.
 
 ### 6.3.2 Fluxos Alternativos
@@ -382,12 +382,12 @@ Não há.
 
 ## 7.2 Condições
 
-### 7.2.1 Pré Condições
+### 7.2.1 Pré-Condições
 
-#### 7.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 7.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário ouvir um álbum salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado o álbum.
 
-#### 7.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 7.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar logado em uma conta válida.
 
 ## 7.3 Fluxos de Evento
@@ -395,7 +395,7 @@ Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar
 ### 7.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Álbuns".
-- O usuário seleciona um álbum.[FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
+- O usuário seleciona um álbum. [FA01][FA02][FA03][FA04][FA05][FA06][FA07][FA08][FA09]
 - O usuário seleciona uma música.
 - O usuário começa a ouvir as músicas do álbum.
 
@@ -420,7 +420,7 @@ Para que seja possível o usuário ouvir um álbum salvo ele deve primeiro estar
 
 #### 7.3.2.5 [FA05] – Adicionar álbum à fila 
 - No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "adicionar à fila".
-- O álbum selecionado é adicionada á fila de reprodução.
+- O álbum selecionado é adicionado á fila de reprodução.
 
 #### 7.3.2.6 [FA06] – Ir para o álbum completo 
 - No passo 3 do fluxo básico, em um álbum específico o usuário seleciona a opção "ir para o álbum completo".
@@ -467,12 +467,12 @@ Não há.
 
 ## 8.2 Condições
 
-### 8.2.1 Pré Condições
+### 8.2.1 Pré-Condições
 
-#### 8.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 8.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário selecionar um artista salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado as músicas do artista.
 
-#### 8.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 8.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário selecionar um artista salvo ele deve primeiro estar logado em uma conta válida.
 
 ## 8.3 Fluxos de Evento
@@ -480,7 +480,7 @@ Para que seja possível o usuário selecionar um artista salvo ele deve primeiro
 ### 8.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Artistas".
-- O usuário seleciona um artista.[FA01][FA02][FA03][FA04]
+- O usuário seleciona um artista. [FA01][FA02][FA03][FA04]
 - O usuário é redirecionado para a página do artista.
 
 ### 8.3.2 Fluxos Alternativos
@@ -530,12 +530,12 @@ Não há.
 
 ## 9.2 Condições
 
-### 9.2.1 Pré Condições
+### 9.2.1 Pré-Condições
 
-#### 9.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 9.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário ouvir um podcast salvo ele deve possuir conexão com a internet, a menos que ele tenha baixado o podcast.
 
-#### 9.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 9.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário ouvir um podcast salvo ele deve primeiro estar logado em uma conta válida.
 
 ## 9.3 Fluxos de Evento
@@ -543,8 +543,8 @@ Para que seja possível o usuário ouvir um podcast salvo ele deve primeiro esta
 ### 9.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Podcasts e Vídeos".
-- O usuário seleciona um podcast.[FA01][FA02]
-- O usuário seleciona um episódio.[FA03][FA04][FA05]
+- O usuário seleciona um podcast. [FA01][FA02]
+- O usuário seleciona um episódio. [FA03][FA04][FA05]
 - O usuário ouve o podcast.
 
 ### 9.3.2 Fluxos Alternativos
@@ -601,12 +601,12 @@ Não há.
 
 ## 10.2 Condições
 
-### 10.2.1 Pré Condições
+### 10.2.1 Pré-Condições
 
-#### 10.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 10.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário ouvir uma estação salva ele deve possuir conexão com a internet.
 
-#### 10.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 10.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário ouvir uma estação salva ele deve primeiro estar logado em uma conta válida.
 
 ## 10.3 Fluxos de Evento
@@ -614,7 +614,7 @@ Para que seja possível o usuário ouvir uma estação salva ele deve primeiro e
 ### 10.3.1 Fluxo Básico	 	 	
 - O usuário seleciona a opção "Sua Biblioteca".
 - O usuário seleciona a opção "Estações".
-- O usuário seleciona uma estação.[FA01][FA02][FA03]
+- O usuário seleciona uma estação. [FA01][FA02][FA03]
 - O usuário seleciona uma música da estação.
 - O usuário ouve a estação.
 
@@ -662,12 +662,12 @@ Não há.
 
 ## 11.2 Condições
 
-### 11.2.1 Pré Condições
+### 11.2.1 Pré-Condições
 
-#### 11.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 11.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário ouvir um daily mix ele deve possuir conexão com a internet.
 
-#### 11.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 11.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário ouvir um daily mix ele deve primeiro estar logado em uma conta válida.
 
 ## 11.3 Fluxos de Evento
@@ -719,12 +719,12 @@ Não há.
 
 ## 12.2 Condições
 
-### 12.2.1 Pré Condições
+### 12.2.1 Pré-Condições
 
-#### 12.2.1.1 Pré Condição 01 - Usuário deve possuir conexão com a internet
+#### 12.2.1.1 Pré-Condição 01 - Usuário deve possuir conexão com a internet
 Para que seja possível o usuário filtrar conteúdo na biblioteca ele deve possuir conexão com a internet.
 
-#### 12.2.1.2 Pré Condição 02 - Usuário deve estar logado
+#### 12.2.1.2 Pré-Condição 02 - Usuário deve estar logado
 Para que seja possível o usuário filtrar conteúdo na biblioteca ele deve primeiro estar logado em uma conta válida.
 
 ## 12.3 Fluxos de Evento
