@@ -10,8 +10,7 @@
 
 #### Elicitação de Requisitos
 
-* [Planejamento da Elicitação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o)
-* [:x: Resultados da Elicitação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Resultados-da-Elicita%C3%A7%C3%A3o)
+* [Planejamento e Resultados da Elicitação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o)
 
 #### Modelagem de Requisitos
 * **Inicial**  
