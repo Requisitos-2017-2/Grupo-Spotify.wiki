@@ -6,7 +6,7 @@
 
 #### Pré-rastreabilidade
 
-* [:x: Rich Picture e Argumentação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Pr%C3%A9-Rastreabilidade)
+* [ Rich Picture e Argumentação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Pr%C3%A9-Rastreabilidade)
 
 #### Elicitação de Requisitos
 
