@@ -160,34 +160,38 @@ O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto es
 
 Utilizamos um formulário para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
 
-Abaixo o formulário de entrevista do usuário:
+Abaixo o formulário de entrevista sobre as preferências do usuário:
 
-![]()
-![]()
-![]()
-![]()
+![Parte 1](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario.png)
+![Parte 2](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario2.png)
+![Parte 3](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario3.png)
+![Parte 4](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario4.png)
+![Parte 5](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario5.png)
+![Parte 6](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/formulario_usuario6.png)
 
-Abaixo os resultados obtidos através do formulário:
+Abaixo os resultados de respostas não escritas obtidos através do formulário:
 
 ![faixa etária](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/fx_etaria.png)
 ![sexo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/sexo.png)
 ![frequência](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/padroes_uso.png)
-![Ocasiões](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/cenario_de_uso.png)
 ![Aparelho](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/dispositivos.png)
 ![Usa aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/uso_aplicativos.png)
 ![Qual aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/aplicativos_concorrentes.png)
 ![Concorrentes 1](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt1.png)
 ![Concorrentes 2](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt2.png)
 ![Classificação](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/satisfacao.png)
-![Agrada](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/agrada.png)
-![Melhoria](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/melhorias.png)
-![Menos Gosta](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/desgosta.png)
 ![Disposto a usar](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/novos_usuarios.png)
 ![Frequência músicas novas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/frequencia.png)
 
 ### 2.1.3. Entrevista - Aplicação
 
 Utilizamos outro formulário para a aplicação, apesar de não termos tido a quantidade de respostas na mesma proporção com as do usuário, devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify sobre as funcionalidades oferecidas.
+
+Abaixo o formulário de entrevista sobre a aplicação:
+
+![Parte 1](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/formulario_aplicacao.png)
+![Parte 2](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/formulario_aplicacao2.png) 
+![Parte 3](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/formulario_aplicacao3.png)
 
 Abaixo os resultados obtidos através do formulário:
 
@@ -199,8 +203,6 @@ Abaixo os resultados obtidos através do formulário:
 ![Facebook](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/facebook.png)
 ![Plataformas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/plataformas.png)
 ![Nova funcionalidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/sugestao.png)
-
-### 2.1.4. Entrevista - Artista
 
 ### 2.1.5. Evolução das ProtoPersonas
 
