@@ -24,6 +24,14 @@
 ![Frequência músicas novas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/frequencia.png)
 
 ## Aplicação
+![Tipo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/tipos_spotify.png)
+![Facilidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/facilidade_uso.png)
+![Tempo de uso](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/tempo_uso.png)
+![Maior uso](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/maior_uso.png)
+![Frequência problemas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/problemas.png)
+![Facebook](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/facebook.png)
+![Plataformas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/plataformas.png)
+![Nova funcionalidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/sugestao.png)
 
 # Evolução das ProtoPersonas
 
