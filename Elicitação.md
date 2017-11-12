@@ -39,6 +39,26 @@
 
 *** - Usuários em seus diferentes níveis.
 
+## ¯\_(ツ)_/¯  Mas o que é Elicitação?  ¯\_(ツ)_/¯
+
+### Contextualizando...
+
+O dicionário nos diz que _Elicitar_ consiste em descobrir, tornar explícito, obter o máximo de informações para o conhecimento do objeto em questão. De modo que, cabe a elicitação, em conjunto a outras técnicas, a tarefa de identificar os fatos que compõem os requisitos do sistema, de forma a prover o mais correto e mais completo entendimento do que é demandado daquele software.
+
+### Elicitação
+
+'A Elicitação de Requisitos é uma fase muito importante em qualquer projeto de desenvolvimento de software, pois se elaborada de maneira incorreta, todo o projeto estará comprometido. É importante, pois é nesse momento que identificamos e definimos a estratégia de desenvolvimento do software.' - Thiago Pereira, iMasters.
+
+### Elicitação dentro do Spotify
+
+Tomando como base a importância da Elicitação de Requisitos descrita no tópico anterior, como grupo decidimos planejar duas semanas de elicitação totalmente iterativas e incrementais - premissa do [Manifesto Ágil](http://www.manifestoagil.com.br/) - agregando mais valor ao que foi proposto pela disciplina, que foi apenas uma semana. 
+
+A estratégia adotada pelo time foi que faríamos reuniões que utilizariam a abordagem [Design Thinking](https://www.sebrae.com.br/sites/PortalSebrae/artigos/entenda-o-design-thinking,369d9cb730905410VgnVCM1000003b74010aRCRD), assim nessas reuniões avaliaríamos quais técnicas foram mais positivas e quais não agregaram tanto ao contexto atual do time. 
+
+### Resultados
+
+Os resultados de cada tarefa pode ser acompanhado abaixo:
+
 ## 1.1. Relatório Descritivo - Semana 1
 
 ### 1.1.1. Planejamento
@@ -50,15 +70,69 @@ Em poucas palavras o processo DT consiste em tentar mapear e mesclar - de maneir
 O time será dividido em dois, sendo que um estará voltado para identificar o perfil do usuário e o outro para levantar dados acerca do aplicativo _Spotify_. Após a realização da atividades por parte dos times, os dados levantados serão agrupados a fim de obtermos várias e diversas visões tanto de usuário como da aplicação. 
 Essa reunião foi proposta para que ocorresse de maneira cíclica, sendo que a cada semana o time se reúne e expõe suas opiniões a respeito das técnicas de elicitação propostas. De maneira a avaliar quais técnicas foram mais positivas e quais não agregaram tanto ao contexto atual do time, ou seja, priorizar as informações que mais agregam através da técnica de _MoSCoW_.
 
+Basicamente, essa primeira reunião foi para que houvesse o planejamento das técnicas que utilizaríamos, priorizando as que mais fariam sentido para o nosso contexto atual. 
+
 ### 1.1.2. Questionários e Guia
 
-Foram criados dois formulários e um guia de entrevista pela equipe. Cada qual seguindo um objetivo diferente em relação à coleta de dados acerca da aplicação Spotify, o _modus operandi_ dos usuários e o mini mundo em que estão inclusos.
+Foram criados dois formulários e dois guias de entrevista pela equipe. Cada qual seguindo um objetivo diferente em relação à coleta de dados acerca da aplicação Spotify, o _modus operandi_ dos usuários e o mini mundo em que estão inclusos.
 
 Os formulários foram criados para explorarem dois tipos de questões acerca do trabalho: o primeiro tem como objetivo captar informações do usuário e seu perfil, o segundo busca captar informações relevantes quanto ao uso do sistema do Spotify.
 
 O Guia de Entrevista tem como objetivos principais: conhecer a base de usuários regulares do Spotify para entender suas preferências, e entender melhor como se da a relação entre o usuário e a aplicação.
 
+Abaixo os guias/roteiros propostos pelo time: 
+
+## ROTEIRO DE ENTREVISTA USUÁRIO
+
+Estilo de entrevista:  Guiada (Questões pré-definidas com liberdade de respostas livres para o usuário).
+
+Objetivo da entrevista: Conhecer a base de usuários regulares do Spotify para entender suas preferências visando uma melhor interação entre o usuário e a aplicação 
+
+##### Perguntas:
+
+1. O spotify foi o primeiro sistema que você utilizou para escutar músicas? Se não, por quê você resolveu utilizá-lo? 
+1. Você assina o Spotify ? Se sim, qual o plano que você assinou ?
+1. Você acha que vale a pena assinar o Spotify?
+1. O que te faria assinar o Spotify?
+1. Tem algo no spotify que não te agrada ou que deveria ser modificado segundo sua opinião ?
+1. O que você mais gosta no spotify?
+1. Você acha justo o preço pago pela qualidade do spotify?
+1. Você usa o Spotify integrado com algum outro serviço ou aplicação ? Se sim, explique o motivo.
+1. Você acha o Spotify fácil de usar ? Se não, explique o motivo.
+1. Você já conheceu um novo gênero musical do qual gostou pelo spotify?
+1. O que você acha das rádios do Spotify ?
+1. Você recomendaria o spotify para um amigo ou familiar?
+1. Você gosta das playlists personalizadas que o Spotify sugere ? 
+1. O que você não gosta no Spotify?
+1. Existe alguma funcionalidade que você gostaria de adicionar ao spotify?
+
+## ROTEIRO DE ENTREVISTA APLICAÇÃO
+
+Estilo de entrevista:  Guiada ( questões pré-definidas com liberdade de respostas livres para o usuário).
+
+Objetivo da entrevista: Conhecer como o usuário interage com o sistema de acordo com as possibilidades de uso que ele oferece.
+
+**Perguntas:**
+
+1. Quais os pontos positivos e negativos da “Rádio Spotify”? O que você não alteraria e o que alteraria?
+1. Você costuma criar playlists no spotify? Se sim, o recurso é completamente satisfatório?  Tem algo que você mudaria?
+1. Você busca por músicas à partir das rádios de gêneros disponíveis no spotify?
+1. Em qual plataforma você prefere usar o Spotify ?
+1. Gosta do sistema de recomendações do Spotify? Acredita que é eficiente? Porquê?
+1. Você compartilha suas playlists online? O recurso funciona de forma satisfatória?    
+1. Você encontra sempre o conteúdo que procura no aplicativo? Acredita que ele é eficiente?
+1. Qual a maior carência funcional que você identifica no aplicativo?
+1. Acredita que o suporte ao usuário, com relação a problemas técnicos ou mal-funcionamento, é eficiente/satisfatório?
+1. Quais funcionalidades você considera dispensáveis e quais considera essenciais?
+1. Você utiliza a integração do spotify com TuneWiki? Se sim, o recurso funciona de forma satisfatória?
+1. Acha relevante o conteúdo personalizável dentro do aplicativo? O que identifica mais “necessário” ser personalizável?
+1. Você costuma fazer o download de músicas nos seus dispositivos ? Se sim, como você gerencia seus downloads ? (Como o usuário se mantém informado do espaço usado, das playlists que possui, etc.)
+1. Como você configura a qualidade das suas músicas ? (Por que o usuário escolhe um tipo específico de qualidade)
+1. Como você usa a integração do Spotify com o Facebook? Você sabe como ela funciona ?
+
 ### 1.1.3. Entrevistas
+
+Normalmente a entrevista é uma das primeiras técnicas utilizadas para descobrir as necessidades dos usuários, e conosco não foi diferente. De modo que nos utilizamos do roteiro criado na fase anterior para que fossem feitas entrevistas. Como o público do Spotify é muito amplo e heterogêneo, buscamos obter um espaço amostral bem grande.
 
 ### 1.1.4. Análises
 
@@ -85,9 +159,13 @@ Assim como o planejado no final da primeira semana, o time focou na parte e elic
 O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto específico.Dividiremos o time em 3 frentes,para cobrir uma maior área,sendo a primeira frete focada no ponto de vista do usuário,a segunda frente focada no ponto de vista da aplicação e a terceira focada no ponto de vista do artista.Para explorarmos cada frente tentando abstrair o máximo de informações possíveis ,decidimos primeiramente priorizar as fontes de informação,logo após a priorização escolhemos algumas técnicas para a elicitação de requisitos como brainstorming ,entrevistas,questionários e a introspecção.
 
 ### 2.1.2. Entrevista - Usuário
+
 Utilizamos formulários para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
+
 ### 2.1.3. Entrevista - Aplicação
-Utilizamos outro formulário para a aplicação,apesar de não termos tido a quantidade de respostas na mesma proporção com as do usuário, devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify sobre as funcionalidades oferecidas .
+
+Utilizamos outro formulário para a aplicação, apesar de não termos tido a quantidade de respostas na mesma proporção com as do usuário, devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify sobre as funcionalidades oferecidas.
+
 ### 2.1.4. Entrevista - Artista
 
 ### 2.1.5. Evolução das ProtoPersonas
@@ -97,3 +175,8 @@ Após cada frente ter feito as entrevistas, juntamos as 3 frentes e debatemos os
 
 ### 2.1.7. MoSCoW - Priorização
 MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se elabora uma tabela capaz de mostrar quais requisitos são prioritários e o por quê. Nessa técnica cada item verificado é atribuído a uma das letras M, S, C ou W, de modo que, a letra M vem da palavra *Must*(Deve ter), S vem de *Should*(Deveria ter), C representa *Could*(Poderia ter) e W que vem de *Want*(Interessante ter). Os requisitos atribuídos a M são os mais prioritários da aplicação, seguidos pelos atribuídos a S, C e por último, de prioridade muito baixa, os requisitos de W. O grupo escolheu a técnica pelo fato de ser simples, de fácil compreensão e de boa usabilidade, sendo que foi considerado que as vantagens da técnica são interessantes para o objetivo de priorização perseguido.  
+
+### Referências
+
+[Elicitação e Análise de Requisitos](http://www.univasf.edu.br/~ricardo.aramos/disciplinas/ESI2009_2/Aula10.pdf)
+[Elicitação de requisitos e suas técnicas](https://imasters.com.br/artigo/18032/gerencia-de-projetos/elicitacao-de-requisitos-e-suas-tecnicas/?trace=1519021197&source=single)
