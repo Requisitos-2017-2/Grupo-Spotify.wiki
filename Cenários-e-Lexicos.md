@@ -1,5 +1,5 @@
 # Introdução
-## ¯\_(ツ)_/¯  Mas o que é Cenário?  ¯\_(ツ)_/¯
+## Mas o que é Cenário?
 
 ### Contextualizando...
 
@@ -8,7 +8,7 @@ uma tarefa específica.
 
 Cenários têm sido amplamente utilizados no processo de elicitação dos requisitos de sistemas de software. Neste contexto, cenários são utilizados para descrever as situações de uso do sistema pelos seus usuários e os relacionamentos entre o sistema em desenvolvimento e outros sistemas externos, auxiliando no entendimento e na descoberta de novos requisitos. 
 
-## ¯\_(ツ)_/¯  Mas o que é Léxico?  ¯\_(ツ)_/¯
+## Mas o que é Léxico?
 
 O léxico ampliado da linguagem, ou apenas léxico, é uma uma linguagem que permite a construção de modelos com a perspectiva ontológica, isto é pretende explicar os símbolos (no sentido semiótico) do Universo de Informações.  É fundamental para a construção de software com qualidade, porque estabelece uma âncora de significados no contexto próprio.
 
