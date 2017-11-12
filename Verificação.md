@@ -4,10 +4,9 @@ A Verificação é uma atividade, a qual envolve a análise de um sistema para c
 
 Para verificação e inspeção do trabalho realizado até agora, buscamos encontrar e identificar possíveis problemas na atual documentação do processo de levantamento de requisitos de Software do Spotify. Este documento tem como objetivo manter a rastreabilidade de todos os artefatos até então produzidos.
 
-- **Planejamento:** Nessa fase, determinarão-se os artefatos que serão inspecionados, organizarão-se os artefatos que serão revisados.Também inclui a divisão de tarefas a ser realizadas pelos membros.
-- **Preparação:** Nessa etapa, os participantes são treinados para executarem as funções que lhes foram atribuídas, visando encontrar os defeitos constantes do produto ou artefato de software.
-- **Verificação e Correções:** Esta etapa inclui sessões de trabalho, nas quais os participantes analisam o produto ou artefato de software, com o fim de detectar os defeitos existentes nesses produtos.
-- **Revisão:** Nesta etapa, cada membro irá conferir o artefato revisado, para assegurar-se de que todas as correções necessárias foram feitas.
+**Planejamento:** Nessa fase, determinarão-se os artefatos que serão inspecionados, organizarão-se os artefatos que serão revisados.Também inclui a divisão de tarefas a ser realizadas pelos membros.
+**Verificação e Correções:** Esta etapa consiste na realização do trabalho propriamente dito, nas quais os membros irão analisar o artefato e na mesma hora corrigi-lo.
+**Revisão:** Nesta etapa, cada membro irá conferir o artefato anteriormente revisado, para assegurar de que todos os incrementos e correções necessárias foram feitos.
 
 ## Referências
 
