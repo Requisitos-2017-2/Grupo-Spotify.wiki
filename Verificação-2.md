@@ -1,8 +1,10 @@
 ## Introdução
 
-Seguindo o modelo cíclico - interativo e incremental - proposto pelo time, após reunião de planejamento foram identificadas as lacunas e erros nas técnicas de elicitação e modelagem de requisitos listadas na próxima seção.
+Seguindo o modelo cíclico - interativo e incremental - proposto pelo time, após a segunda reunião de planejamento foram identificados novas lacunas e erros nas técnicas e artefatos listadas na próxima seção.
 
-Feito isso foi acordado que haveria a divisão entre os membros do time para que houvesse o emprego de esforço na refatoração e melhoria dos artefatos gerados pela equipe até o presente momento. Entretanto antes disso foi elaborado um checklist de controle a seguir com os principais aspectos que necessitam de melhorias.
+Feito isso foi acordado que haveria uma nova divisão entre os membros do time para que houvesse o emprego de esforço na refatoração e melhoria dos artefatos gerados pela equipe até o presente momento, dessa vez mudando o "analistas" do artefato, de maneira que não se repetissem os "analistas". 
+
+Entretanto antes disso foi refinado o _Checklist_ elaborado na fase anterior. Sendo este um _Checklist_ de Rastreamento.
 
 ## Problemas Encontrados e Status de Solução
 
@@ -11,28 +13,34 @@ Feito isso foi acordado que haveria a divisão entre os membros do time para que
 - [x] Abranger o Escopo.
 - [x] Especificar melhor tasks (especial de ux).
 - [x] Quebrar soft goals muito abrangentes.
-- [ ] Especificar influencia da gravadora.
-- [ ] Especificar compartilhamentos.
-- [ ] Adicionar outros gerenciamentos (radio, biblio).
-- [ ] Quebrar propaganda em mais tasks.
+- [x] Especificar influencia da gravadora.
+- [x] Especificar compartilhamentos.
+- [x] Adicionar outros gerenciamentos.
+  - [x] Rádio.
+  - [x] Podcast.
+  - [x] Biblioteca.
+- [x] Quebrar propaganda em mais Tasks.
 
 ### iSTAR
-
+- [x] Novas Versões.
+  - [x] Geral.
+  - [x] Free.
+  - [x] Premium.
 
 ### ESPECIFICAÇÃO SUPLEMENTAR
-- [ ] Granularizar as funcionalidades que garantem a facilidade de uso.
-- [ ] Definir melhor a rapidez do sistema.
-- [ ] Granularizar as funcionalidades que garantem a confiabilidade.
+- [x] Granularizar as funcionalidades que garantem a facilidade de uso.
+- [x] Definir melhor a Rapidez do sistema.
+- [x] Granularizar as funcionalidades que garantem a confiabilidade.
 
 ### USER STORIES
-- [ ] Desenvolver mais histórias de usuários.
-- [ ] Melhorar critérios de aceitação.
+- [x] Desenvolver mais histórias de usuários.
+- [x] Melhorar critérios de aceitação.
 
 ### CASOS DE USO
 - [x] Evoluir descrição dos casos de uso.
-- [x] Faltam especificações.
+- [x] Adicionar especificações mais descritivas.
 
-### C&L
+### Cenários & Léxicos
 - [x] Adicionar mais Léxicos devido à evolução do projeto.
   - [x] "Salvar música".
   - [x] "Salvar artista".
@@ -59,5 +67,19 @@ Feito isso foi acordado que haveria a divisão entre os membros do time para que
 - [x] Desenvolver modelos mais complexos de argumentação.
 
 ### RICH PICTURE
-- [x] Os RichPictures desenvolvidos abrangem todo o escopo da aplicação.
 - [x] Desenvolver RichPicture do Artista.
+
+## CheckList de Verificação e Validação
+
+### RichPicture
+
+1 - Todos os pontos de vista estão definidos em RichPictures separados?
+Resposta: Sim
+
+2 - Todos os atores do sistema estão definidos no richpicture?
+
+Resposta: Não
+Modificações: O usuário visitante precisa ser adicionado.
+3 - O richpicture geral está representando bem o sistema?
+
+Resposta: Sim
