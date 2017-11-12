@@ -7,12 +7,22 @@
 
 # Questionários
 ## Usuário
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+![faixa etária](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/fx_etaria.png)
+![sexo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/sexo.png)
+![frequência](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/padroes_uso.png)
+![Ocasiões](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/cenario_de_uso.png)
+![Aparelho](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/dispositivos.png)
+![Usa aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/uso_aplicativos.png)
+![Qual aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/aplicativos_concorrentes.png)
+![Concorrentes 1](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt1.png)
+![Concorrentes 2](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt2.png)
+![Classificação](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/satisfacao.png)
+![Agrada](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/agrada.png)
+![Melhoria](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/melhorias.png)
+![Menos Gosta](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/desgosta.png)
+![Disposto a usar](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/novos_usuarios.png)
+![Frequência músicas novas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/frequencia.png)
+
 ## Aplicação
 
 # Evolução das ProtoPersonas
