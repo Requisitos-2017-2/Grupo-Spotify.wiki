@@ -23,11 +23,6 @@
   * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
   * [Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
 
-  * **Sprint 01**  
-    -[Planejamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Planejamento-Sprint-01)
-  * **Sprint 02**  
-    -[:x: Planejamento]()   
-
 * **Intencional**
 
   * [iStar](https://github.com/Requisitos-2017-2/Grupo06/wiki/iStar)
