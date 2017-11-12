@@ -144,8 +144,6 @@ _Brainstorming_ é uma dinâmica em grupo, usada em várias empresas, start-ups,
 
 Em nosso projeto, os requisitos coletados previamente serão utilizados por cada membro do time para que possam propor possíveis novas funcionalidades para o aplicativo Spotify, essas proposições serão realizadas através de uma sessão de BrainStorming.
 
-Abaixo algumas possíveis funcionalidades conquistadas através do BrainStorming:
-
 ### 1.1.6 ProtoPersonas
 
 Inicialmente, as _personas_ são um personagem fictício criado para representar os diferentes perfis de usuários que temos, para que nos ajude a guiar as decisões do projeto construindo um produto muito mais direcionado para nosso público. No entanto, temos que esse é um processo custoso e muitas vezes trabalhoso demais. Assim, temos uma variante mais simples da _persona_, a _proto-persona_. Para se fazer uma proto-persona, podemos montar o layout da sua proto-persona da maneira que desejarmos, mas é interessante que abranja os seguintes tópicos: Quem é esse usuário e como ele é (personalidade), Alguns comportamentos, Informações demográficas como idade e profissão e suas necessidades e/ou objetivos por exemplo.
@@ -161,6 +159,13 @@ O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto es
 ### 2.1.2. Entrevista - Usuário
 
 Utilizamos um formulário para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
+
+Abaixo o formulário de entrevista do usuário:
+
+![]()
+![]()
+![]()
+![]()
 
 Abaixo os resultados obtidos através do formulário:
 
