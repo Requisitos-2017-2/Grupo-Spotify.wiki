@@ -39,7 +39,7 @@
 
 *** - Usuários em seus diferentes níveis.
 
-## ¯\_(ツ)_/¯  Mas o que é Elicitação?  ¯\_(ツ)_/¯
+## Mas o que é Elicitação?
 
 ### Contextualizando...
 
