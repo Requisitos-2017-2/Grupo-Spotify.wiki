@@ -19,31 +19,22 @@
 7. [Interfaces](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)  
   7.1 [Interfaces do Usuário](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#71-interfaces-de-usu%C3%A1rio)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.1 [Tela Inicial](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#711-tela-inicial)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.1.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7111-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.1.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7112-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.2 [Login](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#712-login)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.2.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7121-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.2.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7122-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.3 [Home](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#713-home)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.3.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7131-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.3.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7132-mobile)    
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.4 [Página de busca](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#714-p%C3%A1gina-de-busca)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.4.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7141-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.4.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7142-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.5 [Biblioteca](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#715-biblioteca)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.5.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7151-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.5.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7152-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.6 [Músicas](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#716-m%C3%BAsicas)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.6.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7161-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.6.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7162-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.7 [Artistas](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#717-artistas)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.7.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7171-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.7.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7172-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.8 [Álbuns](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#718-%C3%81lbuns)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.8.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7181-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.8.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7182-mobile)  
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.9 [Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#719-r%C3%A1dio)  
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.9.1 [Desktop](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7191-desktop)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.9.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7192-mobile)  
   7.2 [Interfaces de Hardware](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)   
   7.3 [Interfaces de Software](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)   
@@ -118,14 +109,15 @@ Com relação a interface do sistema, podemos ver que esta apresenta botões que
 
 ## 5.1 Utilização em tempo integral
 
-O sistema está disponível para uso 24 horas por dia e 7 dias por semana sendo possível utilizá-lo também sem conexão a internet, pois o sistema possui funcionalidades que não necessitam de conexão com a internet.
+O sistema se propõe a estar disponível para uso 24 horas por dia e 7 dias por semana sendo possível utilizá-lo também sem conexão a internet, pois o sistema possui funcionalidades que não necessitam de conexão com a internet.
 
 ## 5.2 Garantia de dados armazenados
 
-O sistema deve manter todos os dados referentes a todo tipo de clientes e conteúdo disponível.
+O sistema deverá manter todos os dados referentes a todo tipo de clientes e conteúdo disponível.
 
 # 6. Desempenho
-- Tempo de resposta da aplicação não deve ser maior do que 3 segundos.
+
+A aplicação, sempre que executada em hardware adequado (conforme suas [especificações](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar-2/_edit#3-requisitos-m%C3%ADnimos-do-sistema)), não deve interferir de forma negativa na experiência do usuário durante o seu uso. Tempo de resposta da aplicação não deve ser maior do que 3 segundos.
 
 # 7. Interfaces
 
@@ -133,75 +125,48 @@ O sistema deve manter todos os dados referentes a todo tipo de clientes e conte�
 
 ### 7.1.1 Tela inicial
 
-#### 7.1.1.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
-
-#### 7.1.1.2 Mobile
+#### 7.1.1.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_phone.jpg)
-
 
 ### 7.1.2 Login
 
-#### 7.1.2.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_desktop.png)
-
-#### 7.1.2.2 Mobile
+#### 7.1.2.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/login_cred_phone.jpg)
 
 ### 7.1.3 Home
 
-#### 7.1.3.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
-
-#### 7.1.3.2 Mobile
+#### 7.1.3.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
 
 ### 7.1.4 Página de Busca
 
-#### 7.1.4.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_desktop.png)
-
-#### 7.1.4.2 Mobile
+#### 7.1.4.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/busca_phone.png)
 
 ### 7.1.5 Biblioteca
 
-#### 7.1.5.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/recentes_desktop.png)
 
-#### 7.1.5.2 Mobile
+#### 7.1.5.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/biblioteca_phone.png)
 
 ### 7.1.6 Músicas
 
-#### 7.1.6.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_desktop.png)
-
-#### 7.1.6.2 Mobile
+#### 7.1.6.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/musicas_phone.png)
 
 ### 7.1.7 Artistas
 
-#### 7.1.7.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_desktop.png)
-
-#### 7.1.7.2 Mobile
+#### 7.1.7.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/artistas_phone.png)
 
 ### 7.1.8 Álbuns
 
-#### 7.1.8.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
-
-#### 7.1.8.2 Mobile
+#### 7.1.8.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_phone.png)
 
 ### 7.1.9 Rádio
 
-#### 7.1.9.1 Desktop
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/albuns_desktop.png)
-
-#### 7.1.9.2 Mobile
+#### 7.1.9.1 Mobile
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/radio_phone.png)
 
 ## 7.2 Interfaces de Hardware
@@ -213,3 +178,15 @@ O hardware deve possuir uma saída de áudio e possibilitar a comunicação com 
 | Desktop | C++ |
 | Android | Java |
 | iOS | Objective-C |
+
+## 7.4 Interfaces de usuário
+
+Terá uma interface gráfica que permita que o usuário realize todas as funcionalidades necessárias para o funcionamento da aplicação.
+
+## 7.5 Interfaces de comunicação
+
+A comunicação entre os usuários da aplicação acontecerá através de um ambiente gráfico e interativo.
+
+## 8. Requisitos de Licenciamento
+
+A utilização do software é garantida a qualquer usuário.
