@@ -15,7 +15,7 @@ A equipe criou os modelos iStar de Dependências Estratégicas com o escopo gera
 
 ## 3.1. Usuário Free Rationale
 
-![Usuario free rationale](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/free rationale ver 2.jpg)
+![Usuario free rationale](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/free_rationale_ver_2.jpg)
 
 
 
