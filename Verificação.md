@@ -4,11 +4,15 @@ A Verificação é uma atividade, a qual envolve a análise de um sistema para c
 
 Para verificação e inspeção do trabalho realizado até agora, buscamos encontrar e identificar possíveis problemas na atual documentação do processo de levantamento de requisitos de Software do Spotify. Este documento tem como objetivo manter a rastreabilidade de todos os artefatos até então produzidos.
 
+O processo proposto está descrito nas fases abaixo:
+
 **Planejamento:** Nessa fase, determinarão-se os artefatos que serão inspecionados, organizarão-se os artefatos que serão revisados.Também inclui a divisão de tarefas a ser realizadas pelos membros.
 
 **Verificação e Correções:** Esta etapa consiste na realização do trabalho propriamente dito, nas quais os membros irão analisar o artefato e na mesma hora corrigi-lo.
 
 **Revisão:** Nesta etapa, cada membro irá conferir o artefato anteriormente revisado, para assegurar de que todos os incrementos e correções necessárias foram feitos.
+
+**De volta a fase de Planejamento**: Como o time propôs uma análise cíclica, temos que esta consistirá em duas fases, assim essa última fase propõe que voltemos a fase de Planejamento para que possamos mitigar ainda mais os riscos e erros dos projetos. 
 
 ## Estratégia adotada pelo time
 
