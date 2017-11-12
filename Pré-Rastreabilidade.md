@@ -1,4 +1,4 @@
-## ¯\_(ツ)_/¯  Mas o que é RichPicture?  ¯\_(ツ)_/¯
+## Mas o que é RichPicture?
 
 ### Contextualizando...
 
