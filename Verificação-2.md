@@ -1,14 +1,14 @@
 ## Introdução
 
-Após reunião de planejamento foram identificadas as lacunas e erros nas técnicas de elicitação e modelagem de requisitos listadas na próxima seção.
+Seguindo o modelo cíclico - interativo e incremental - proposto pelo time, após reunião de planejamento foram identificadas as lacunas e erros nas técnicas de elicitação e modelagem de requisitos listadas na próxima seção.
 
 Feito isso foi acordado que haveria a divisão entre os membros do time para que houvesse o emprego de esforço na refatoração e melhoria dos artefatos gerados pela equipe até o presente momento. Entretanto antes disso foi elaborado um checklist de controle a seguir com os principais aspectos que necessitam de melhorias.
 
 ## Problemas Encontrados e Status de Solução
 
 ### NFR
-- [x] Relações entre task e soft goals.
-- [ ] Escopo pequeno.
+- [x] Estabelecer relações entre Task e Soft Goals.
+- [x] Abranger o Escopo.
 - [x] Especificar melhor tasks (especial de ux).
 - [x] Quebrar soft goals muito abrangentes.
 - [ ] Especificar influencia da gravadora.
