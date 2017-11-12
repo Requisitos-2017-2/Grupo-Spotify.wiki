@@ -160,15 +160,53 @@ O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto es
 
 ### 2.1.2. Entrevista - Usuário
 
-Utilizamos formulários para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
+Utilizamos um formulário para fazermos as entrevistas do usuário,tentamos abrangir uma maior variedade de usuários ,tivemos um espaço amostral de 89 pessoas para gerar os gráficos de preferências e reclamações dos usuários.A partir das informações recebidas ,percebemos alguns requisitos dos usuários.
+
+Abaixo os resultados obtidos através do formulário:
+
+![faixa etária](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/fx_etaria.png)
+![sexo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/sexo.png)
+![frequência](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/padroes_uso.png)
+![Ocasiões](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/cenario_de_uso.png)
+![Aparelho](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/dispositivos.png)
+![Usa aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/uso_aplicativos.png)
+![Qual aplicativo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/aplicativos_concorrentes.png)
+![Concorrentes 1](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt1.png)
+![Concorrentes 2](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/concorrentes_pt2.png)
+![Classificação](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/satisfacao.png)
+![Agrada](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/agrada.png)
+![Melhoria](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/melhorias.png)
+![Menos Gosta](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/desgosta.png)
+![Disposto a usar](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/novos_usuarios.png)
+![Frequência músicas novas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_usuario/frequencia.png)
 
 ### 2.1.3. Entrevista - Aplicação
 
 Utilizamos outro formulário para a aplicação, apesar de não termos tido a quantidade de respostas na mesma proporção com as do usuário, devido a falta de conhecimento da maioria das pessoas que utilizam o Spotify sobre as funcionalidades oferecidas.
 
+Abaixo os resultados obtidos através do formulário:
+
+![Tipo](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/tipos_spotify.png)
+![Facilidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/facilidade_uso.png)
+![Tempo de uso](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/tempo_uso.png)
+![Maior uso](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/maior_uso.png)
+![Frequência problemas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/problemas.png)
+![Facebook](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/facebook.png)
+![Plataformas](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/plataformas.png)
+![Nova funcionalidade](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/resultados_aplicacao/sugestao.png)
+
 ### 2.1.4. Entrevista - Artista
 
 ### 2.1.5. Evolução das ProtoPersonas
+
+#### 2.1.5.1 Maria
+![Maria](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/maria.png)
+
+#### 2.1.5.2 Jair
+![Jair](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/jair.png)
+
+#### 2.1.5.3 Braulia
+![Braulia](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/elicitacao/protopersonas/braulia.png)
 
 ### 2.1.6. Análises
 Após cada frente ter feito as entrevistas, juntamos as 3 frentes e debatemos os resultados que cada frente chegou, para tentar abrangir todas as frentes. Entendemos ao fim das entrevistas muito mais que somente requisitos, entendemos que o spotify focado em mobile e o em desktop são duas aplicações diferentes, fazendo com que tenhamos requisitos para cada plataforma, pois cada uma tem requisitos diferentes, mesmo sendo a mesma aplicação.
