@@ -14,17 +14,20 @@ Como todos os integrantes do time tinham experiencia com esse tipo de diagramaç
 
 É bastante interessante ver como o ferramental de elicitação se complementa, de maneira que é fácil ver a relação que pode ser estabelecida entre os [Cenários e Léxicos](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-e-Lexicos) e os Diagrama aqui apresentado. Assim sendo foi elaborada uma tabela associativa que tenta relacionar os aspectos de cada técnica, cada elemento presente na tabela é encontrado em algum diagrama e esse elemento irá redirecionar para algum Cenário ou Léxico correspondente, de maneira que essa tabela servirá como uma espécie de "legenda dos diagramas".
 
-
+|Termos que remetem aos Cenários e Léxicos|
+|:---------------------------------------:|
 |[Usuário](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-2#usu%C3%A1rio)|
 |[Busca](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#busca)|
 |[Logar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#realizar-login)|
 |[Buscar Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#buscar-m%C3%BAsica)|
 |[Playlist](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#playlist)|
+|[Compartilhar Playlist](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#compartilhar-playlist)|
 |[Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#r%C3%A1dio)|
 |[Gostar da Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#curtir-m%C3%BAsica)|
 |[Desgostar da Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#n%C3%A3o-curtir-m%C3%BAsica)|
 |[Ouvir Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#ouvir-r%C3%A1dio)|
-
+|[Usuário Free](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#conta-free)|
+|[Usuário Premium](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#conta-premium)|
 
 ## Diagrama Geral
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaGeral.png)
