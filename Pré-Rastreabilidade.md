@@ -32,7 +32,7 @@ Já com relação ao modelo Argumentativo, decidimos que o grupo faria junto est
 
 ### Resultados
 
-Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, mas foi interessante ver certos pontos que alguns colegas trataram e outros não. Após a validação dos modelos com os professores, foram versionados ambos os modelos.
+Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, mas foi interessante ver certos pontos que alguns colegas trataram e outros não. Após a validação dos modelos com os professores, foram versionados ambos os modelos e criado um modelo que suprisse a visão de um artista.
 
 **Abaixo as soluções *individuais* desenvolvidas pelo time:**
 
@@ -54,11 +54,13 @@ Autor: Álax Alves
 
 **Abaixo as soluções *conjuntas* desenvolvidas pelo time:**
 
-## Versão 1.0 - Visão do Usuário
+## Versão 1.1 - Visão do Usuário
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/final_usuario_v1.jpg">
 
-## Versão 1.0 - Visão da Aplicação
+## Versão 1.1 - Visão da Aplicação
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/final_spotfy_v1.jpg">
+
+## Versão 1.1 - Visão do Artista
 
 Abaixo as soluções do modelo argumentativo desenvolvidas pelo time:
 
