@@ -37,7 +37,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.9 [Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#719-r%C3%A1dio)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.9.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7192-mobile)  
   7.2 [Interfaces de Hardware](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)   
-  7.3 [Interfaces de Software](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)
+  7.3 [Interfaces de Software](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)   
   7.4 [Interfaces de Comunicação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar-2/_edit#74-interfaces-de-comunica%C3%A7%C3%A3o)
 8. [Requisitos de Licenciamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar-2/_edit#8-requisitos-de-licenciamento)
 
@@ -89,9 +89,6 @@ A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem n
 
 Essa premissa é praticamente padrão em qualquer aplicação, e no Spotify não é diferente, já que através dos [questionários](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o#112-question%C3%A1rios-e-guia) que foram aplicados identificamos que o sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
-![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
-**Início desktop**
-
 ![Início mobile](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_phone.png)
 **Início mobile**
 
@@ -103,9 +100,6 @@ Com relação a interface do sistema, podemos ver que esta apresenta botões que
 
 ![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)  
 **Barra de navegação em aparelhos móveis**
-
-![Barra de navegação no desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_lateral_desktop.png)  
-**Barra de navegação no desktop**
 
 ## 4.3 Rapidez do Sistema
 
