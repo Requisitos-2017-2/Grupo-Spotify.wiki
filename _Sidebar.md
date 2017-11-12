@@ -17,10 +17,10 @@
   - [Cenários e Léxicos](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-e-Lexicos)
 * **Tradicional**
   - [Diagrama de Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Diagramas-de-Casos-de-Uso)
-  - [:x: Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
-  - [:x: Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+  - [Especificação dos Casos de Uso](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+  - [Especificação Suplementar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * **Ágil**
-  * [:x: Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
+  * [Product Backlog](https://github.com/Requisitos-2017-2/Grupo06/wiki/Product-Backlog)
   * [Releases](https://github.com/Requisitos-2017-2/Grupo06/wiki/Release-01)
 
 * **Intencional**
@@ -30,7 +30,7 @@
 
 * **Análise**
 
-  * [:x: Verificação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Verifica%C3%A7%C3%A3o)
+  * [Verificação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Verifica%C3%A7%C3%A3o)
 
 * **Pós-Rastreabilidade**
 
