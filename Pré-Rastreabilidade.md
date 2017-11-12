@@ -60,7 +60,7 @@ Autor: Álax Alves
 ## Versão 1.0 - Visão da Aplicação
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/final_spotfy_v1.jpg">
 
-Abaixo as soluções desenvolvidas pelo time:
+Abaixo as soluções do modelo argumentativo desenvolvidas pelo time:
 
 ## Versão 1.0
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/arg/arg1_v1.jpg">
@@ -70,3 +70,4 @@ Abaixo as soluções desenvolvidas pelo time:
 
 ## Referências
 
+[Rich Pictures](http://www.betterevaluation.org/en/evaluation-options/richpictures)
