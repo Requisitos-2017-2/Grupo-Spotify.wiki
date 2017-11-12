@@ -32,7 +32,7 @@ Já com relação ao modelo Argumentativo, decidimos que o grupo faria junto est
 
 ### Resultados
 
-Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperados, mas foi interessante ver certos pontos que alguns colegas trataram e outros não. Após a validação dos modelos com os professores, foram versionados ambos os modelos.
+Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, mas foi interessante ver certos pontos que alguns colegas trataram e outros não. Após a validação dos modelos com os professores, foram versionados ambos os modelos.
 
 **Abaixo as soluções *individuais* desenvolvidas pelo time:**
 
