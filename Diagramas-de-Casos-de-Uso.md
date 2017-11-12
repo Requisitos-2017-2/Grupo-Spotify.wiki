@@ -10,6 +10,22 @@ _Aqui descreveremos a forma de trabalho adotada pelo time_
 
 Como todos os integrantes do time tinham experiencia com esse tipo de diagramação, foi decidido que o time seria dividido para que houvessem mais modelos de referencia, assim sendo foram inicialmente realizados diversos modelos individuais, ou seja, que representassem uma função individual da aplicação, podem ser entendidas como _Features_. Após a realização dos modelos individuais, houveram as considerações dos professores e as duvidas foram sanadas. Assim o time se sentiu preparado para construir o modelo que representasse a aplicação em si. 
 
+## Tabela Descritiva
+
+É bastante interessante ver como o ferramental de elicitação se complementa, de maneira que é fácil ver a relação que pode ser estabelecida entre os [Cenários e Léxicos](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-e-Lexicos) e os Diagrama aqui apresentado. Assim sendo foi elaborada uma tabela associativa que tenta relacionar os aspectos de cada técnica, cada elemento presente na tabela é encontrado em algum diagrama e esse elemento irá redirecionar para algum Cenário ou Léxico correspondente, de maneira que essa tabela servirá como uma espécie de "legenda dos diagramas".
+
+
+|[Usuário](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-2#usu%C3%A1rio)|
+|[Busca](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#busca)|
+|[Logar](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#realizar-login)|
+|[Buscar Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#buscar-m%C3%BAsica)|
+|[Playlist](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#playlist)|
+|[Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/L%C3%A9xicos-Vers%C3%A3o-1#r%C3%A1dio)|
+|[Gostar da Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#curtir-m%C3%BAsica)|
+|[Desgostar da Música](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#n%C3%A3o-curtir-m%C3%BAsica)|
+|[Ouvir Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/Cen%C3%A1rios-Vers%C3%A3o-2#ouvir-r%C3%A1dio)|
+
+
 ## Diagrama Geral
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaGeral.png)
 [Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/uc/DiagramaGeral.png)
