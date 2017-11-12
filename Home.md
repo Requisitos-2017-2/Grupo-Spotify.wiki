@@ -21,7 +21,7 @@ _Este repositório se propões a realizar a fases de levantamento dos requisitos
 
 ## ¯\_(ツ)_/¯  Mas o que é Spotify?  ¯\_(ツ)_/¯
 
-Spotify é um serviço de _streaming_ de música, podcast e vídeo que foi lançado oficialmente em 7 de outubro de 2008. Ele é desenvolvido pela startup Spotify AB na Suécia. Ele fornece conteúdo protegido provido de restrição de gestão de direitos digitais de gravadoras e empresas de mídia. O Spotify é um serviço _freemium_, ou seja, possui recursos básicos que são gratuitos(_free_)) com propagandas ou limitações, enquanto recursos adicionais, como qualidade de transmissão aprimorada e downloads de música, são oferecidos para assinaturas pagas(_premium_).
+Spotify é um serviço de _streaming_ de música, podcast e vídeo que foi lançado oficialmente em 7 de outubro de 2008. Ele é desenvolvido pela startup Spotify AB na Suécia. Ele fornece conteúdo protegido provido de restrição de gestão de direitos digitais de gravadoras e empresas de mídia. O Spotify é um serviço _freemium_, ou seja, possui recursos básicos que são gratuitos(_free_) com propagandas ou limitações, enquanto recursos adicionais, como qualidade de transmissão aprimorada e downloads de música, são oferecidos para assinaturas pagas(_premium_).
 
 ## ¯\_(ツ)_/¯  Mas o que é Engenharia de Requisitos?  ¯\_(ツ)_/¯
 
