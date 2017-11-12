@@ -38,6 +38,6 @@ PRESSMAN, Roger S. Engenharia de Software. Mc Graw Hill, 6 ed, Porto Alegre, 201
 
 SOMMERVILLE, Ian. Engenharia de Software. Pearson, 9 ed, São Paulo, 2011.
 
-[Introdução à Engenharia de Software - Prof. Givanaldo Rocha de Souza] (http://docente.ifrn.edu.br/givanaldorocha/disciplinas/engenharia-de-software-licenciatura-em-informatica/introducao-parte 1)
+[Introdução à Engenharia de Software - Prof. Givanaldo Rocha de Souza] (http://docente.ifrn.edu.br/givanaldorocha/disciplinas/engenharia-de-software-licenciatura-em-informatica/introducao-parte-1)
 
 [O que é Spotify?](https://pt.wikipedia.org/wiki/Spotify)
