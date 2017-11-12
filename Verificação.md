@@ -5,8 +5,19 @@ A Verificação é uma atividade, a qual envolve a análise de um sistema para c
 Para verificação e inspeção do trabalho realizado até agora, buscamos encontrar e identificar possíveis problemas na atual documentação do processo de levantamento de requisitos de Software do Spotify. Este documento tem como objetivo manter a rastreabilidade de todos os artefatos até então produzidos.
 
 **Planejamento:** Nessa fase, determinarão-se os artefatos que serão inspecionados, organizarão-se os artefatos que serão revisados.Também inclui a divisão de tarefas a ser realizadas pelos membros.
+
 **Verificação e Correções:** Esta etapa consiste na realização do trabalho propriamente dito, nas quais os membros irão analisar o artefato e na mesma hora corrigi-lo.
+
 **Revisão:** Nesta etapa, cada membro irá conferir o artefato anteriormente revisado, para assegurar de que todos os incrementos e correções necessárias foram feitos.
+
+## Estratégia adotada pelo time
+
+Primeiramente o time fez uma primeira versão do _Checklist_ de Verificação, onde foram identificados todos os "_gaps_", ou lacunas, de todos os artefatos que foram produzidos pelo time. Juntamente com todas as recomendações feitas pelos professores orientadores.
+
+Logo após validação e correção dos professores, foi produzida uma segunda versão do _Checklist_, que pode ser lista abaixo.
+
+### [Verificação - Versão 1](https://github.com/Requisitos-2017-2/Grupo06/wiki/Verifica%C3%A7%C3%A3o-1)
+### [Verificação - Versão 2](https://github.com/Requisitos-2017-2/Grupo06/wiki/Verifica%C3%A7%C3%A3o-2)
 
 ## Referências
 
