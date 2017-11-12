@@ -25,7 +25,7 @@ A equipe criou os modelos iStar de Dependências Estratégicas com o escopo gera
 ![Usuario premium SR](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/rationale_usuario_premium_end.jpg)
 
 
-## 3.2.2 Usuário Premium Rationale 2
+## 3.2.2 Usuário Premium vesão 2
 
 ![Usuario premium rationale](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/premium_rationale_ver_2.jpg)
 
