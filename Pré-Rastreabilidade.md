@@ -37,7 +37,6 @@ Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, 
 **Abaixo as soluções *individuais* desenvolvidas pelo time:**
 
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/rich_alax.jpg">
-Autor: Álax Alves
 
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/rich_andre.jpg">
 
