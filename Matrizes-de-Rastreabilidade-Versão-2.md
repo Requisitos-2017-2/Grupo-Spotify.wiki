@@ -15,10 +15,3 @@
 | Álbums sejam ouvidos| :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :white_check_mark: | :white_check_mark: |
 | Artistas sejam ouvidos | :white_check_mark: | :ballot_box_with_check: |   | :white_check_mark: | :ballot_box_with_check: | :ballot_box_with_check: |
 
-# Backward From Versão 2
-| Requisitos | Rich Picture | Argumentação | Entrevista - Usuário | Entrevista - Aplicação |
-| --- | ---- | ------------------ | --- | --- | 
-||||||
-||||||
-||||||
-||||||
