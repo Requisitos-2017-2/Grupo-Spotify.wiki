@@ -60,7 +60,7 @@ Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, 
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich/final_spotfy_v1.jpg">
 
 ## Versão 1.1 - Visão do Artista
-<img width="850" height="550" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich_picture_artista.jpg">
+<src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/rich_picture_artista.jpg">
 
 Abaixo as soluções do modelo argumentativo desenvolvidas pelo time:
 
