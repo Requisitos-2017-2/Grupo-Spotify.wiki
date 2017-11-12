@@ -13,7 +13,7 @@
 | 11 | Usuário premium deve ser capaz de não ver anúncio | [Visão da Aplicação](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-da-aplica%C3%A7%C3%A3o) | [Versão 1.4](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-14) |
 | 12 | A aplicação deve ser capaz de ser multi-plataforma |  [Visão do usuário](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-do-usu%C3%A1rio) | - |
 | 13 | A aplicação deve ser capaz de ser disponibilizar podcast | [Visão da Aplicação](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-da-aplica%C3%A7%C3%A3o) | - |
-| 14 | Usuário deve ser capaz de realizar download |  | [Versão 1.3](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-13) |
+| 14 | Usuário deve ser capaz de realizar download | - | [Versão 1.3](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-13) |
 | 15 | Usuário deve ser capaz de criar playlists |  [Visão do usuário](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-do-usu%C3%A1rio) | - |
 | 16 | Gravadora deve ser capaz de publicar músicas | [Visão do usuário](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-do-usu%C3%A1rio) | - |
 | 17 | Artista deverá ser capaz de obter informações sobre suas músicas| [Visão do Artista ](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Pr%C3%A9-Rastreabilidade#vers%C3%A3o-11---vis%C3%A3o-do-artista) |  |
