@@ -64,11 +64,18 @@ Os modelos que obtivemos tiveram alguns aspectos parecidos, o que era esperado, 
 
 Abaixo as soluções do modelo argumentativo desenvolvidas pelo time:
 
-## Versão 1.0
+## Versão 1.1
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/arg/arg1_v1.jpg">
 
-## Versão 1.1
+## Versão 1.2
 <img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/arg/arg2_v2.jpg">
+
+
+## Versão 1.3
+<img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/arg/args_3.jpg">
+
+##Versão 1.4
+<img width="750" height="450" src="https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/arg/args_4.jpg">
 
 ## Referências
 
