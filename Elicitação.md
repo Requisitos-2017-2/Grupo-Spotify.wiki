@@ -8,11 +8,11 @@
   - [1.1.5. BrainStorming](#115-brainstorming)
 - [2.1 Relatório Descritivo - Semana 2](#21-relat%C3%B3rio-descritivo---semana-2)
   - [2.1.1. Planejamento](#211-planejamento)
-  - [2.1.2. Questionário - Usuário](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/#212-question%C3%A1rio---usu%C3%A1rio)
-  - [2.1.3. Questionário - Aplicação](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/#213-question%C3%A1rio---aplica%C3%A7%C3%A3o)
-  - [2.1.4. ProtoPersonas](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/#214-protopersonas)
-  - [2.1.5. Análises](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/#215-an%C3%A1lises)
-  - [2.1.6. MoSCoW - Priorização](https://github.com/Requisitos-2017-2/Grupo-Spotify/wiki/Elicita%C3%A7%C3%A3o/#216-moscow---prioriza%C3%A7%C3%A3o)
+  - [2.1.2. Questionário - Usuário](#212-question%C3%A1rio---usu%C3%A1rio)
+  - [2.1.3. Questionário - Aplicação](#213-question%C3%A1rio---aplica%C3%A7%C3%A3o)
+  - [2.1.4. ProtoPersonas](#214-protopersonas)
+  - [2.1.5. Análises](#215-an%C3%A1lises)
+  - [2.1.6. MoSCoW - Priorização](#216-moscow---prioriza%C3%A7%C3%A3o)
 
 # 1. Cronograma
 |Data|Atividades Previstas|
