@@ -15,7 +15,7 @@
 | <b><i>US06</i></b> | Eu, como usuário, desejo adicionar uma nova música a minha biblioteca no Spotify. | 8 | :heavy_check_mark: |
 | <b><i>US07</i></b> | Eu, como usuário, desejo adicionar uma música a minha playlist. | 8 | :heavy_check_mark: |
 | <b><i>US08</i></b> | Eu, como usuário, desejo criar um playlist no Spotify. | 8 | :heavy_check_mark: |
-| <b><i>US09</i></b> | Eu, como usuário, desejo desconectar da minha conta no Spotify para que alguém possa entrar com outra conta.| 8 | :heavy_check_mark: |
+| <b><i>US09</i></b> | Eu, como usuário, desejo compartilhar músicas com outro usuário.| 8 | :heavy_check_mark: |
 | <b><i>US10</i></b> | Eu, como usuário, desejo compartilhar uma playlist com outro usuário. | 8 | :heavy_check_mark: |
 | <b><i>US11</i></b> | Eu, como usuário, desejo gerenciar minhas playlists. | 8 | :heavy_check_mark: |
 
