@@ -37,11 +37,17 @@
     &nbsp;&nbsp;&nbsp;&nbsp;7.1.9 [Rádio](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#719-r%C3%A1dio)  
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.1.9.2 [Mobile](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7192-mobile)  
   7.2 [Interfaces de Hardware](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)   
-  7.3 [Interfaces de Software](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)   
+  7.3 [Interfaces de Software](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)
+  7.4 [Interfaces de Comunicação](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar-2/_edit#74-interfaces-de-comunica%C3%A7%C3%A3o)
+8. [Requisitos de Licenciamento](https://github.com/Requisitos-2017-2/Grupo06/wiki/Especifica%C3%A7%C3%A3o-Suplementar-2/_edit#8-requisitos-de-licenciamento)
+
 # 1. Introdução
 
 ## 1.1 Finalidade
-Este documento tem como finalidade descrever as especificações suplementares do aplicativo Spotify, definindo requisitos não funcionais que não são identificáveis em casos de uso. O documento possui descrições de usabilidade, performance, além de suportabilidade do Spotify, de maneira a capturar os requisitos de sistema que não foram identificados imediatamente nos Casos de Uso. Entre estes requisitos estão incluídos: Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade,confiabilidade, desempenho e suportabilidade e outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
+
+Este documento tem como finalidade descrever as especificações suplementares do aplicativo Spotify, definindo requisitos não funcionais que não são identificáveis em casos de uso. O documento possui descrições de usabilidade, performance, além de suportabilidade do Spotify, de maneira a capturar os requisitos de sistema que não foram identificados imediatamente nos Casos de Uso. 
+
+Entre estes requisitos estão incluídos: Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade,confiabilidade, desempenho e suportabilidade e outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
 
 ## 1.2 Escopo
 O artefato documenta requisitos não funcionais a serem supridos pela aplicação Spotify, abrangendo assuntos relacionados a funcionalidades não utilizáveis como usabilidade, confiabilidade, desempenho e interfaces. O objetivo do Spotify é disponibilizar conteúdo musical digitalmente de maneira que seus usuários posam ter acesso.
@@ -123,6 +129,8 @@ A aplicação, sempre que executada em hardware adequado (conforme suas [especif
 
 ## 7.1 Interfaces de Usuário
 
+Terá uma interface gráfica que permita que o usuário realize todas as funcionalidades necessárias para o funcionamento da aplicação. A premissa descrita acima é refletida nas imagens que temos abaixo.
+
 ### 7.1.1 Tela inicial
 
 #### 7.1.1.1 Mobile
@@ -179,11 +187,7 @@ O hardware deve possuir uma saída de áudio e possibilitar a comunicação com 
 | Android | Java |
 | iOS | Objective-C |
 
-## 7.4 Interfaces de usuário
-
-Terá uma interface gráfica que permita que o usuário realize todas as funcionalidades necessárias para o funcionamento da aplicação.
-
-## 7.5 Interfaces de comunicação
+## 7.4 Interfaces de Comunicação
 
 A comunicação entre os usuários da aplicação acontecerá através de um ambiente gráfico e interativo.
 
