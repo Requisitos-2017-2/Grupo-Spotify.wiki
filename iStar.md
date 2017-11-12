@@ -19,7 +19,7 @@ A equipe criou os modelos iStar de Dependências Estratégicas com o escopo gera
 
 ![Usuario free SR](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/rationale_usuario_free_end.jpg)
 
-## 3. Usuário Free versão 2
+## 3.1.2 Usuário Free versão 2
 
 ![Usuario free rationale](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/free_rationale_ver_2.jpg)
 
@@ -32,7 +32,7 @@ A equipe criou os modelos iStar de Dependências Estratégicas com o escopo gera
 ## 3.2.2 Usuário Premium versão 2
 ![Usuario premium SR](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/istar_guilherme.png)
 
-## 3.2.2 Usuário Premium versão 3
+## 3.2.3 Usuário Premium versão 3
 
 ![Usuario premium rationale](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/premium_rationale_ver_2.jpg)
 
