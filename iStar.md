@@ -7,6 +7,9 @@ A equipe criou os modelos iStar de Dependências Estratégicas com o escopo gera
 
 ![SD](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStar/final_istar.jpg)
 
+# 2.2  Strategic Dependency Model versão 1(SD)
+ ![SD](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/iStarGeneral_ver_2.jpg)
+
 
 
 # 3. Strategic Rationale Model (SR)
