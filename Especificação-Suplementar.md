@@ -88,9 +88,7 @@ O Spotify também funciona em diversos sistemas de som, Tvs e aparelhos de som d
 
 ## 4.1 Facilidade de Uso
 
-A aplicação deve ser intuitiva o suficiente para que possa ser utilizada sem nenhum tipo de treinamento. A interatividade da aplicação deve permitir que os usuários tenham acesso ao conteúdo da aplicação facilmente. Além disso, qualquer outra funcionalidade da aplicação deve ser clara e objetiva, de modo que o usuário tenha uma curva de aprendizado mínima e uma experiência agradável desde o primeiro uso.
-
-Essa premissa é praticamente padrão em qualquer aplicação, e no Spotify não é diferente, já que através dos [questionários](https://github.com/Requisitos-2017-2/Grupo06/wiki/Elicita%C3%A7%C3%A3o#112-question%C3%A1rios-e-guia) que foram aplicados identificamos que o sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
+O sistema não exige conhecimentos prévios e é intuitivo, de modo que usuário é capaz de aprender como utilizar as funcionalidades disponíveis sozinho enquanto navega pelo sistema. Sua navegação é intuitiva e simples.
 
 ![Início desktop](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/inicio_desktop.png)
 **Início desktop**
@@ -100,9 +98,7 @@ Essa premissa é praticamente padrão em qualquer aplicação, e no Spotify não
 
 ## 4.2 Interface Gráfica
 
-Temos que a aplicação deverá apresentar: Facilidade de uso. A interface de usuário ser desenvolvida levando em consideração as melhores práticas sobre UI/UX. A interface de usuário deve ser responsiva e adaptável a dispositivos móveis. A interface de usuário em dispositivos móveis deve conter apenas funcionalidades que não necessitem de muita interação do desenvolvedor. 
-
-Com relação a interface do sistema, podemos ver que esta apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
+A interface do sistema, podemos ver que esta apresenta botões que levam o usuário as funcionalidades mais utilizadas e relevantes do sistema evitando que ele perca tempo procurando dentro da aplicação.
 
 ![Barra de navegação em aparelhos móveis](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/especificacao_suplementar/barra_phone.png)  
 **Barra de navegação em aparelhos móveis**
