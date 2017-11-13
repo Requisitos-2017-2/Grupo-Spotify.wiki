@@ -20,3 +20,5 @@ Em outras palavras, na rastreabilidade forward-from ligam-se requisitos a artefa
 * [Versão 2](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade-Vers%C3%A3o-2)
 
 ## Referências
+
+[Rastreabilidade de Requisitos - Miriam Sayão & Julio Cesar Sampaio do Prado Leite](http://www-di.inf.puc-rio.br/~julio/rastreabilidade5.pdf)
