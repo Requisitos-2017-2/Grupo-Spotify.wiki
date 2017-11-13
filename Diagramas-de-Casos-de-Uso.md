@@ -1,4 +1,4 @@
-## ¯\_(ツ)_/¯  Mas o que são Diagramas de Caso de Uso?  ¯\_(ツ)_/¯
+## Mas o que são Diagramas de Caso de Uso?
 
 Esta é uma das técnicas mais usadas para captar e representar os requisitos funcionais de um sistema é o uso de Casos de Uso e o Diagrama de Casos de Uso. Essa técnica descreve as interações de um ou mais usuários com o sistema, de certa forma representando uma narrativa sobre como o sistema é, ou virá, a ser utilizado. Basicamente, o Diagrama de Casos de Uso tem o objetivo de auxiliar a comunicação entre os analistas e o cliente. 
 
