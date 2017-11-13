@@ -61,8 +61,8 @@
 [Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/inicio.png)
 
 #### Músicas Curtidas
-![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/musicas-curtidas.png)
-[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/musicas-curtidas.png)
+![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/musica-curtida.png)
+[Visualizar a imagem em tamanho maior](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/musica-curtida.png)
 
 #### Nome de Usuário
 ![](https://raw.githubusercontent.com/wiki/Requisitos-2017-2/Grupo06/cel/lexicosv2/nome-de-usuario.png)
