@@ -34,4 +34,4 @@
 
 * **Pós-Rastreabilidade**
 
-  * [:x: Matrizes de Rastreabilidade](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade)
+  * [Matrizes de Rastreabilidade](https://github.com/Requisitos-2017-2/Grupo06/wiki/Matrizes-de-Rastreabilidade)
