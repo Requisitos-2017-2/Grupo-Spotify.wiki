@@ -143,7 +143,23 @@ Objetivo da entrevista: Conhecer como o usuário interage com o sistema de acord
 1. Como você configura a qualidade das suas músicas ? (Por que o usuário escolhe um tipo específico de qualidade)
 1. Como você usa a integração do Spotify com o Facebook? Você sabe como ela funciona ?
 
+###Respostas:
 
+1. Não sei,não utilizo a radio no Spotify
+2. sim,acho o recurso satisfatório,nunca tive problemas ao tentar compartilhar ou criar playlist.
+3. Não,geralmente busco a partir de recomendações do Spotify e de amigos as contas. 
+4. Mobile.
+5. Sim,não sei se é eficiente no geral,mas normalmente costumo gostar das sugestões. 
+6. Sim, compartilho e recebo playlists, acho satisfatório e um dos diferenciais do Spotify.
+7. Não, as vezes tenho dificuldades para encontrar algum cantor ou música que quero ouvir, acredito que seja eficiente não é comum eu procurar uma música e não achar, mas já aconteceu.
+8. Não sei dizer ao certo, mas acho que o formato das músicas após os downloads, pois acabo não podendo ouvir em alguns lugares devido ao formato.
+9. Nunca tive problemas com o Spotify,então nunca precisei entrar em contato com o suporte técnico.
+10. Para mim, a rádio é dispensável,pois não utilizo,e é essencial a funcionalidade de fazer download das faixas que mais gosto.
+11. Não.
+12. Sim,acho relevante,pois posso criar um ambiente só meu dentro da aplicação.O mais necessário ser personalizado é a playlist na minha opinião.
+13. Sim,costumo fazer downloads frequentemente. 
+14. Tento colocar na melhor qualidade possível.
+15. Eu utilizo o Facebook para realizar o login,mas não sei ao certo como funciona.
 
 ### 1.1.3. Entrevistas
 
