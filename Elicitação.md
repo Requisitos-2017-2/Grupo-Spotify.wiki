@@ -143,7 +143,7 @@ Objetivo da entrevista: Conhecer como o usuário interage com o sistema de acord
 1. Como você configura a qualidade das suas músicas ? (Por que o usuário escolhe um tipo específico de qualidade)
 1. Como você usa a integração do Spotify com o Facebook? Você sabe como ela funciona ?
 
-###Respostas:
+#### Respostas:
 
 1. Não sei,não utilizo a radio no Spotify
 2. sim,acho o recurso satisfatório,nunca tive problemas ao tentar compartilhar ou criar playlist.
