@@ -102,13 +102,28 @@ Objetivo da entrevista: Conhecer a base de usuários regulares do Spotify para e
 1. O que você não gosta no Spotify?
 1. Existe alguma funcionalidade que você gostaria de adicionar ao spotify?
 
+
+**Respostas:**
+1. Não,antigamente utilizava o YouTube para essa finalidade, até conhecer o spotify. Conheci por meio de recomendações de amigos.
+2. sim,o plano premium para universitário,que é R$ 8,99 por mês.
+3. A facilidade de ouvir música offline,foi o que mais me atraiu.
+4. Poder ouvir as músicas sem precisar ter acesso a internet.
+5. As vezes ao procurar uma música e não estar disponível,é algo que poderiam melhorar. 
+6. A facilidade de ouvir músicas a hora que eu quiser,e poder compartilhar playlists.
+7. sim,totalmente,levando em consideração que teria que aumentar o  plano de internet para ouvir online caso não tivesse uma conta premium.
+8. Não,pois sou um pouco leiga sobre isso,então acabo utilizando somente o Spotify.
+9. Sim,acho ele muito autoexplicativo.
+10. Sim,através das indicações feita pelo Spotify,eu consegui achar novas bandas de gêneros que já gosto.
+11. Não utilizo muito,pois como disse,uso só para baixar minhas músicas e compartilhar com os amigos.
+12. Sim,já recomendei para muitos amigos.
+13. Na versão premium não tenho muito o que reclamar,mas lembro que odiava as propagandas na versão gratuita.
+14. Eu não sei se essa funcionalidade existe,mas gostaria de um fórum onde pudessemos pedir músicas que não tem no Spotify.
 ### Roteiro e Resultado da Entrevista sobre a Aplicação
 
 Estilo de entrevista:  Guiada ( questões pré-definidas com liberdade de respostas livres para o usuário).
 
 Objetivo da entrevista: Conhecer como o usuário interage com o sistema de acordo com as possibilidades de uso que ele oferece.
 
-**Perguntas:**
 
 1. Quais os pontos positivos e negativos da “Rádio Spotify”? O que você não alteraria e o que alteraria?
 1. Você costuma criar playlists no spotify? Se sim, o recurso é completamente satisfatório?  Tem algo que você mudaria?
@@ -125,6 +140,8 @@ Objetivo da entrevista: Conhecer como o usuário interage com o sistema de acord
 1. Você costuma fazer o download de músicas nos seus dispositivos ? Se sim, como você gerencia seus downloads ? (Como o usuário se mantém informado do espaço usado, das playlists que possui, etc.)
 1. Como você configura a qualidade das suas músicas ? (Por que o usuário escolhe um tipo específico de qualidade)
 1. Como você usa a integração do Spotify com o Facebook? Você sabe como ela funciona ?
+
+**Respostas**
 
 ### 1.1.3. Entrevistas
 
