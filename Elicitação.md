@@ -20,7 +20,7 @@
 |**1**|**PRIMEIRA SEMANA**|
 |30/08|Planejamento - Utilizando uma abordagem Design Thinking|
 |31/08|Elaborar Questionários e o Guia de Entrevista|
-|01/09|Entrevistas com os Usuários|
+|01/09|Entrevistas com os Usuários ***|
 |02/09|Análises dos dados coletados|
 |03/09|Brainstorming sobre os dados coletados|
 |05/09|Agrupar e documentar os dados levantados|
@@ -179,7 +179,7 @@ Em nosso projeto, os requisitos coletados previamente serão utilizados por cada
 
 ### 2.1.1. Planejamento
 Assim como o planejado no final da primeira semana, o time focou na parte e elicitação de requisitos ,tentando identificar as fontes de informações e executar a coleta de dados para ter uma melhor visão dos problemas encontradas pelo Spotify e em como deveríamos agir para diminuir ou acabar com essas dificuldades. 
-O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto específico.Dividiremos o time em 3 frentes,para cobrir uma maior área,sendo a primeira frete focada no ponto de vista do usuário,a segunda frente focada no ponto de vista da aplicação e a terceira focada no ponto de vista do artista.Para explorarmos cada frente tentando abstrair o máximo de informações possíveis ,decidimos primeiramente priorizar as fontes de informação,logo após a priorização escolhemos algumas técnicas para a elicitação de requisitos como brainstorming ,entrevistas,questionários e a introspecção.
+O grupo irá trabalhar em 3 frentes distintas,que irão convergir em um ponto específico.Dividiremos o time em 2 frentes,para cobrir uma maior área,sendo a primeira frete focada no ponto de vista do usuário e a segunda frente focada no ponto de vista da aplicação. Para explorarmos cada frente tentando abstrair o máximo de informações possíveis ,decidimos primeiramente priorizar as fontes de informação,logo após a priorização escolhemos algumas técnicas para a elicitação de requisitos como brainstorming ,entrevistas,questionários e a introspecção.
 
 ### 2.1.2. Questionário - Usuário
 
@@ -275,5 +275,5 @@ MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se
 
 ### Referências
 
-[Elicitação e Análise de Requisitos](http://www.univasf.edu.br/~ricardo.aramos/disciplinas/ESI2009_2/Aula10.pdf)
+[Elicitação e Análise de Requisitos](http://www.univasf.edu.br/~ricardo.aramos/disciplinas/ESI2009_2/Aula10.pdf)  
 [Elicitação de requisitos e suas técnicas](https://imasters.com.br/artigo/18032/gerencia-de-projetos/elicitacao-de-requisitos-e-suas-tecnicas/?trace=1519021197&source=single)
